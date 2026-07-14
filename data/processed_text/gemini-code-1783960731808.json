@@ -1,0 +1,643 @@
+[
+  {
+    "title": "Rožky z droždia",
+    "description": "Dokonalé domáce pekárenské rožky z kysnutého cesta, pripravované špeciálnou technikou pečenia s horúcou parou pre dosiahnutie mimoriadnej vláčnosti.",
+    "prep_time_minutes": 100,
+    "category": "Slané pečivo",
+    "yield": "10 ks rožkov",
+    "metadata": {
+      "source_type": "Výstrižok z tlačených novín / časopisu",
+      "magazine_section": "téma jednota",
+      "author_signature": "-dp-"
+    },
+    "instructions": [
+      "Príprava rúry: Rúru zapneme s predstihom. Hneď od začiatku zohrievania umiestnime do stredu rúry prázdny plech, na ktorom budeme neskôr piecť. Na úplné dno rúry položíme starší plech alebo nádobu, do ktorej budeme neskôr liať vodu. Rúru necháme dôkladne rozohriať spolu s oboma plechmi na 250 °C na programe horný a dolný ohrev. K rúre si pripravíme 1 hrnček s teplou vodou (objem cca 200 ml).",
+      "Príprava cesta: Do misy preosejeme hladkú múku, urobíme v nej hlbšiu jamku, do ktorej vlejeme vlažnú vodu (alebo mlieko), rozmrvíme čerstvé droždie, pridáme cukor a premiešame. Necháme droždie pár minút naštartovať (vytvoriť kvások).",
+      "K naštartovanému kvásku pridáme soľ a lyžicu zmäknutého masla. Rukami alebo robotom dôkladne vymiesime hladké cesto. Správne vypracované cesto sa musí úplne odliepať od stien misy aj od rúk (ak je príliš lepivé, opatrne dosypeme múku). Misu prikryjeme vlhkou utierkou a necháme cesto 30 minút kysnúť.",
+      "Tvarovanie: Vykysnuté cesto vyklopíme na dosku a rozdelíme ho rovnomerne na 10 častí. Každú časť premiesime v rukách, vyvaľkáme do úhľadnej guľôčky a necháme na doske 5 minút oddychovať.",
+      "Na nepomúčenej pracovnej doske (cesto sa vďaka maslu vôbec nelepí) vyvaľkáme každú guľôčku pomocou valčeka na tenký trojuholník.",
+      "Trojuholník začneme rolovať od najširšej časti smerom k ostrému špicu, čím vyformujeme klasický tvar rožka.",
+      "Vytvarované rožky ukladáme vedľa seba na plech vyložený papierom na pečenie, prikryjeme ich čistou fóliou a necháme finálne 40 minút vykysnúť na plechu.",
+      "Pečenie s parou: Vykysnuté rožky na papieri na pečenie prenesieme do rozpálenej rúry na stredný plech. Okamžite do spodného rozhorúčeného plechu na dne rúry vylejeme pripravený pohár (cca 2 dl) teplej vody, aby v rúre prudko vznikla para, a dvierka rýchlo zatvoríme. Takto pečieme 10 minút.",
+      "Po 10 minútach dvierka rúry otvoríme, bezpečne a rýchlo vyberieme spodný plech so zvyšnou vodou a teplotu rúry stiahneme na 200 °C. Rožky dopekáme ešte približne 10 až 15 minút (spolu cca 20-25 minút pečenia), kým povrch nebude mať krásnu celistvú zlatistú farbu a rožky nebudú pri poklepaní zospodu znieť duto.",
+      "Po vybratí z rúry hotové horúce rožky ihneď pofŕkame čistou vodou pomocou ručného rozprašovača a necháme ich voľne vychladnúť na kuchynskej mriežke."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Hladká múka",
+        "amount": "500 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vlažná voda (alebo mlieko)",
+        "amount": "260-270 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Maslo",
+        "amount": "1 lyžica"
+      },
+      {
+        "component": "Cesto",
+        "name": "Soľ",
+        "amount": "2 lyžičky"
+      },
+      {
+        "component": "Cesto",
+        "name": "Cukor",
+        "amount": "1 lyžička"
+      },
+      {
+        "component": "Cesto",
+        "name": "Čerstvé droždie",
+        "amount": "1/2 kocky (alebo 1 vrecko sušeného droždia)"
+      },
+      {
+        "component": "Pečenie a dokončenie",
+        "name": "Teplá voda (do spodného plechu na paru)",
+        "amount": "cca 200 ml (2 dl)"
+      },
+      {
+        "component": "Pečenie a dokončenie",
+        "name": "Čistá voda v rozprašovači (na pofŕkanie po upečení)",
+        "amount": "podľa potreby"
+      }
+    ]
+  },
+  {
+    "title": "Griláž bez Salka",
+    "description": "Tradičný nepečený vianočný dezert z upáleného karamelu, tuku a šľahačky spojený s mletými orechmi a vrstvený na tortové oblátky.",
+    "prep_time_minutes": 30,
+    "category": "Nepečené dezerty",
+    "yield": "3 tortové oblátky",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "paper_condition": "Starší papier so stopami po pečení a mastnotou"
+    },
+    "instructions": [
+      "Kryštálový cukor upálime v hrnci na hladký karamel.",
+      "Do horúceho karamelu opatrne pridáme tuk (Heru) a tekutú šľahačku.",
+      "Zmes za stáleho miešania varíme, kým sa všetko nespojí a hmota nezačne hustnúť.",
+      "Do zhustnutej horúcej hmoty vmiešame mleté vlašské orechy.",
+      "Ešte teplú grilážovú zmes rovnomerne natrieme na tortové oblátky (vystačí na 3 vrstvy oblátok).",
+      "Hotovú griláž poskladáme na seba, zaťažíme na pár hodín ťažkým predmetom a po stuhnutí nakrájame."
+    ],
+    "ingredients": [
+      {
+        "component": "Karamelový základ",
+        "name": "Kryštálový cukor",
+        "amount": "30 dkg"
+      },
+      {
+        "component": "Karamelový základ",
+        "name": "Tuk (Hera)",
+        "amount": "25 dkg"
+      },
+      {
+        "component": "Karamelový základ",
+        "name": "Šľahačka (tekutá v krabičke)",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Prísady",
+        "name": "Mleté orechy",
+        "amount": "20 dkg"
+      },
+      {
+        "component": "Korpus",
+        "name": "Tortové oblátky",
+        "amount": "3 ks"
+      }
+    ]
+  },
+  {
+    "title": "Nepečená roláda",
+    "description": "Tradičný nepečený tyčinkový dezert pripravený zo sttuženého tuku, kakaa a bohatej zmesi orechov, kandizovaného ovocia a nakrájaných želé medvedíkov, rovnomerne stočený v tortových oblátkach.",
+    "prep_time_minutes": 25,
+    "category": "Nepečené dezerty",
+    "yield": "4 ks rolád",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "paper_condition": "Malý odtrhnutý papierik s výraznou tyrkysovou/modrou škvrnou v ľavom hornom rohu"
+    },
+    "instructions": [
+      "Do hrnca dáme stužený tuk Iva, práškový cukor a 3 celé vajcia.",
+      "Zmes umiestnime na mierny oheň a za neustáleho poctivého miešania zahrievame, kým hmota výrazne nezhustne a nespojí sa.",
+      "Do zhustnutej teplej maslovej hmoty primiešame 3 lyžice kakaa a 100 g nasekaných vlašských orechov.",
+      "Následne do hrnca pridáme všetky ostatné suroviny: 100 g sušených hrozienok, kandizované ovocie, pomarančovú kôru, nasekanú horkú čokoládu a želatínové cukríky (v recepte vyslovene uvedené ako gumené medvedíky), ktoré sme vopred nakrájali na menšie kúsky.",
+      "Celú plnku v hrnci varechou dôkladne premiešame a necháme krátko odstáť, aby nebola úplne vriaca, ale zostala dobre roztierateľná.",
+      "Vlažnú zmes rovnomerne nanesieme na 4 štvorcové tortové oblátky, pevne ich zrolujeme do tvaru rolády a necháme na chladnom mieste dokonale stuhnúť pred krájaním."
+    ],
+    "ingredients": [
+      {
+        "component": "Varený základ",
+        "name": "Stužený tuk Iva",
+        "amount": "1 kg"
+      },
+      {
+        "component": "Varený základ",
+        "name": "Práškový cukor",
+        "amount": "1/4 kg (250 g)"
+      },
+      {
+        "component": "Varený základ",
+        "name": "Celé vajcia",
+        "amount": "3 ks"
+      },
+      {
+        "component": "Prísady a plnka",
+        "name": "Kakao",
+        "amount": "3 lyžice"
+      },
+      {
+        "component": "Prísady a plnka",
+        "name": "Posekané orechy",
+        "amount": "100 g"
+      },
+      {
+        "component": "Prísady a plnka",
+        "name": "Sušené hrozienka",
+        "amount": "100 g"
+      },
+      {
+        "component": "Prísady a plnka",
+        "name": "Kandizované ovocie",
+        "amount": "podľa chuti (od oka)"
+      },
+      {
+        "component": "Prísady a plnka",
+        "name": "Pomarančová kôra",
+        "amount": "podľa chuti (od oka)"
+      },
+      {
+        "component": "Prísady a plnka",
+        "name": "Želatínové cukríky (medvedíky, nasekané)",
+        "amount": "4-5 ks (prípadne menšia hrsť)"
+      },
+      {
+        "component": "Prísady a plnka",
+        "name": "Horká čokoláda",
+        "amount": "50 g"
+      },
+      {
+        "component": "Korpus / Obal",
+        "name": "Štvorcové tortové oblátky",
+        "amount": "4 ks"
+      }
+    ]
+  },
+  {
+    "title": "Cookies",
+    "description": "Domáce chrumkavé sušienky s ovsenými vločkami, kúskami tmavej čokolády, sušeného ovocia a chrumkavých orechov.",
+    "prep_time_minutes": 35,
+    "category": "Sladké pečivo / Sušienky",
+    "yield": "1-2 plechy (podľa veľkosti kôpok)",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "paper_condition": "Starší linajkový papier vytrhnutý zo zošita s mastnými škvrnami"
+    },
+    "instructions": [
+      "Tuk (Heru alebo Palmarin) rozpustíme v hrnci a necháme ho úplne vychladnúť.",
+      "Vychladnutý tekutý tuk vymiešame v miske spolu s kryštálovým cukrom, vanilkovým cukrom a 3 celými vajcami.",
+      "V samostatnej nádobe zmiešame polohrubú múku, prášok do pečiva a ovsené vločky.",
+      "Sypkú zmes nasypeme k tekutej maslovej zmesi a vareškou dôkladne spracujeme na hustejšie cesto.",
+      "Čokoládu, sušené marhule, hrozienka a orechy nasekame nožom na menšie kúsky a primiešame do hotového cesta.",
+      "Plech vyložíme papierom na pečenie. Malou lyžičkou odoberáme cesto a ukladáme na plech malé kôpky (neukladáme ich príliš blízko seba, nakoľko sa pri pečení roztečú).",
+      "Pečieme v stredne vyhriatej rúre dovtedy, kým okraje sušienok nechytia jemne ružovkastú / zlatistú farbu."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto základ",
+        "name": "Tuk (Hera, Palmarin a p.)",
+        "amount": "25 dg"
+      },
+      {
+        "component": "Cesto základ",
+        "name": "Polohrubá múka",
+        "amount": "25 dg"
+      },
+      {
+        "component": "Cesto základ",
+        "name": "Ovsené vločky",
+        "amount": "20 dg / 200 g"
+      },
+      {
+        "component": "Cesto základ",
+        "name": "Kryštálový cukor",
+        "amount": "15 dg"
+      },
+      {
+        "component": "Cesto základ",
+        "name": "Vanilkový cukor",
+        "amount": "1 bal."
+      },
+      {
+        "component": "Cesto základ",
+        "name": "Prášok do pečiva",
+        "amount": "1 bal."
+      },
+      {
+        "component": "Cesto základ",
+        "name": "Vajcia",
+        "amount": "3 ks"
+      },
+      {
+        "component": "Plnka / Prísady",
+        "name": "Čokoláda",
+        "amount": "10 dg"
+      },
+      {
+        "component": "Plnka / Prísady",
+        "name": "Sušené hrozienka",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Plnka / Prísady",
+        "name": "Sušené marhule",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Plnka / Prísady",
+        "name": "Orechy",
+        "amount": "podľa chuti"
+      }
+    ]
+  },
+  {
+    "title": "Vierchovský koláč",
+    "description": "Chutný sviatočný koláč s nadýchaným orechovým cestom pečeným priamo na tortovej oblátke a bohatou kávovo-maslovou plnkou.",
+    "prep_time_minutes": 45,
+    "category": "Koláče",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka na firemnom tlačive",
+      "unrelated_printed_text": "Troglitazone, SANKYO GROUP, Meeting the Challenge of Diabetes."
+    },
+    "instructions": [
+      "Z 6 vaječných bielkov vyšľaháme tuhý sneh.",
+      "Do snehu postupne pridáme práškový cukor a 4 žĺtka, pričom hmotu poriadne miešame.",
+      "Následne zľahka vareškou primiešame 4 až 5 polievkových lyžíc strúhanky, 20 dkg mletých orechov a polovicu prášku do pečiva.",
+      "Pripravené cesto vylejeme na plech, na ktorého dno sme predtým položili tortovú oblátku.",
+      "Pečieme v rúre vyhriatej na 180 °C približne 15 až 20 minút a necháme vychladnúť.",
+      "Na plnku v miske dôkladne vymiešame zmäknuté maslo s práškovým cukrom a 2 zvyšnými žĺtkami.",
+      "Uvaríme silnú zrnkovú kávu, necháme ju vychladnúť a z nej pridáme do maslovej hmoty 2 až 3 kávové lyžičky (k.l.) tekutej studenej kávy pre príchuť.",
+      "Hotovú plnku rozotrieme na upečené cesto, vrch bohato posypeme strúhanou čokoládou a dozdobíme mletými alebo sekanými orechami."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Vaječné bielky",
+        "amount": "6 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Práškový cukor",
+        "amount": "20 dkg"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vaječné žĺtka (do cesta)",
+        "amount": "4 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Strúhanka",
+        "amount": "4-5 P.L."
+      },
+      {
+        "component": "Cesto",
+        "name": "Mleté orechy",
+        "amount": "20 dkg"
+      },
+      {
+        "component": "Cesto",
+        "name": "Prášok do pečiva",
+        "amount": "1/2 balíčka"
+      },
+      {
+        "component": "Cesto",
+        "name": "Tortová oblátka",
+        "amount": "1 ks na dno plechu"
+      },
+      {
+        "component": "Plnka",
+        "name": "Maslo",
+        "amount": "1/4 kg (250 g)"
+      },
+      {
+        "component": "Plnka",
+        "name": "Práškový cukor",
+        "amount": "15 dkg"
+      },
+      {
+        "component": "Plnka",
+        "name": "Vaječné žĺtka (do plnky)",
+        "amount": "2 ks"
+      },
+      {
+        "component": "Plnka",
+        "name": "Uvarená silná zrnková káva (studená)",
+        "amount": "2-3 k.l."
+      },
+      {
+        "component": "Na ozdobu",
+        "name": "Strúhaná čokoláda",
+        "amount": "podľa chuti"
+      }
+    ]
+  },
+  {
+    "title": "Falošné brusnice",
+    "description": "Zavárané červené ríbezle s octom a korením, ktoré svojou chuťou pripomínajú pravé brusnice.",
+    "prep_time_minutes": 20,
+    "category": "Zaváraniny",
+    "yield": "Niekoľko menších pohárov",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "paper_condition": "Pokrčený malý papier so škvrnami"
+    },
+    "instructions": [
+      "Ríbezle dôkladne umyjeme a necháme odkvapkať.",
+      "V nádobe si zmiešame 250 ml octu a 250 ml vody.",
+      "Odkvapkané ríbezle dáme do rajničky, prelejeme ich pripraveným octovým nálevom, zľahka premiešame a následne hneď scedíme.",
+      "Scedené ríbezle vrátime naspäť do rajničky, prilejeme 50 ml čistej vody, zasypeme práškovým cukrom, pridáme celú škoricu a klinčeky.",
+      "Zmes varíme na ohni približne 10 minút.",
+      "Horúcu zmes plníme do čistých zaváracích pohárov, pevne uzavrieme a otočíme hore dnom, kým nevychladnú."
+    ],
+    "ingredients": [
+      {
+        "component": "Základ",
+        "name": "Červené ríbezle",
+        "amount": "1 kg"
+      },
+      {
+        "component": "Prvý nálev",
+        "name": "Ocot",
+        "amount": "250 ml"
+      },
+      {
+        "component": "Prvý nálev",
+        "name": "Voda",
+        "amount": "250 ml"
+      },
+      {
+        "component": "Na varenie",
+        "name": "Práškový cukor",
+        "amount": "650 g"
+      },
+      {
+        "component": "Na varenie",
+        "name": "Voda",
+        "amount": "50 ml"
+      },
+      {
+        "component": "Na varenie",
+        "name": "Celá škorica",
+        "amount": "kúsok"
+      },
+      {
+        "component": "Na varenie",
+        "name": "Klinčeky",
+        "amount": "6 ks"
+      }
+    ]
+  },
+  {
+    "title": "Zamatová torta",
+    "description": "Bohatá, vrstvená čokoládová torta s jemným kakaovým korpusom, striedajúcimi sa vrstvami vanilkového a kakaového krému a mramorovou polevou.",
+    "prep_time_minutes": 60,
+    "category": "Torty",
+    "yield": "1 torta (rozrezaná na 3 pláty)",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "paper_condition": "Trhací linajkový blok s modrým perom"
+    },
+    "instructions": [
+      "Príprava cesta: Vaječné bielky vyšľaháme spolu s kryštálovým cukrom na pevný, tuhý sneh.",
+      "Do snehu po jednom zašľaháme vaječné žĺtka a nakoniec ručne zľahka primiešame polohrubú múku, sódu bikarbónu a kakao.",
+      "Cesto vylejeme do vymastenej a vysypanej tortovej formy. Pečieme v rúre vyhriatej na 180 °C najprv 8 minút, potom formu zhora prikryjeme papierom na pečenie a dopekáme ďalších 8 minút.",
+      "Príprava plnky: V hrnci zmiešame mlieko, polohrubú múku a jedno celé vajce a za stáleho miešania uvaríme na miernom ohni hustú kašu. Necháme ju vychladnúť.",
+      "Zmäknuté maslo zľahka prešľaháme a po lyžiciach doň zapracujeme vlažnú uvarenú kašu. Výsledný krém rozdelíme na dve rovnaké polovice.",
+      "Do prvej polovice krému vmiešame 1 balíček vanilkového cukru.",
+      "Do druhej polovice krému vmiešame 2 polievkové lyžice kakaa a 5 polievkových lyžíc práškového cukru.",
+      "Upečený a vychladnutý tortový korpus vodorovne prerežeme na 3 rovnaké časti.",
+      "Pláty korpusu striedavo natierame svetlým vanilkovým a tmavým kakaovým krémom a vrstvíme ich na seba.",
+      "Vrch a boky torty potrieme zvyšným krémom. Na záver povrch polejeme rozpustenou tmavou polevou (maslo s horkou čokoládou) a do nej ozdobne primiešame bielu polevu (biela čokoláda s trochou oleja) pre dosiahnutie zamatového mramorového efektu."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Vaječné bielky",
+        "amount": "3 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Kryštálový cukor",
+        "amount": "3 PL"
+      },
+      {
+        "component": "Cesto",
+        "name": "Kakao (do cesta)",
+        "amount": "2 PL"
+      },
+      {
+        "component": "Cesto",
+        "name": "Sóda bikarbóna",
+        "amount": "1/2 ČL"
+      },
+      {
+        "component": "Cesto",
+        "name": "Polohrubá múka (do cesta)",
+        "amount": "1 PL"
+      },
+      {
+        "component": "Plnka",
+        "name": "Mlieko",
+        "amount": "1/2 l"
+      },
+      {
+        "component": "Plnka",
+        "name": "Celé vajce",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Plnka",
+        "name": "Maslo",
+        "amount": "250 g"
+      },
+      {
+        "component": "Plnka",
+        "name": "Polohrubá múka (do plnky)",
+        "amount": "5 PL"
+      },
+      {
+        "component": "Plnka - 1. polovica",
+        "name": "Vanilkový cukor",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Plnka - 2. polovica",
+        "name": "Kakao (do plnky)",
+        "amount": "2 PL"
+      },
+      {
+        "component": "Plnka - 2. polovica",
+        "name": "Práškový cukor",
+        "amount": "5 PL"
+      },
+      {
+        "component": "Tmavá poleva",
+        "name": "Maslo",
+        "amount": "50 g"
+      },
+      {
+        "component": "Tmavá poleva",
+        "name": "Horká čokoláda",
+        "amount": "100 g"
+      },
+      {
+        "component": "Biela poleva",
+        "name": "Biela čokoláda",
+        "amount": "10 g"
+      },
+      {
+        "component": "Biela poleva",
+        "name": "Olej",
+        "amount": "1-2 PL"
+      }
+    ]
+  },
+  {
+    "title": "Gaštanová torta",
+    "description": "Jemná torta upečená zo základu z gaštanového pyré a vajíčok, zdobená lahodným krémom zo šľahačky a gaštanov.",
+    "prep_time_minutes": 60,
+    "category": "Torty",
+    "yield": "1 torta",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "paper_condition": "Malý odtrhnutý papierik písaný modrým perom"
+    },
+    "instructions": [
+      "Korpus: Žĺtka oddelíme od bielkov. Žĺtka vyšľaháme s 2 baleniami gaštanového pyré.",
+      "Z bielkov vyšľaháme tuhý sneh, ktorý následne zľahka zapracujeme do gaštanovo-žĺtkovej zmesi.",
+      "Rúru si predhrejeme na 180 °C. Cesto vylejeme do formy a pečieme na teplote 160 °C približne 45 minút.",
+      "Krém: 2 balenia šľahačky v prášku vyšľaháme s 3 dcl mlieka (šľaháme cca 1 minútu).",
+      "Do vyšľahanej šľahačky 'hodíme' 1 zvyšné gaštanové pyré a všetko spolu vyšľaháme do hladkého krému.",
+      "Upečený a vychladnutý korpus potrieme/naplníme pripraveným krémom."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Vajcia",
+        "amount": "8 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Gaštanové pyré",
+        "amount": "2 ks"
+      },
+      {
+        "component": "Krém",
+        "name": "Šľahačka v prášku",
+        "amount": "2 ks"
+      },
+      {
+        "component": "Krém",
+        "name": "Mlieko",
+        "amount": "3 dcl"
+      },
+      {
+        "component": "Krém",
+        "name": "Gaštanové pyré",
+        "amount": "1 ks"
+      }
+    ]
+  },
+  {
+    "title": "Rýchly jablkový koláč",
+    "description": "Jednoduchý a rýchly hrnčekový / liaty koláč so strúhanými jablkami priamo v ceste, preliaty džemom a čokoládou.",
+    "prep_time_minutes": 45,
+    "category": "Koláče",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka na dvoch stranách",
+      "paper_origin": "Poznámkový papier s predtlačou 'Dobrú chuť - vlastné recepty'",
+      "note": "V originálnom texte je pravdepodobne chyba v jednotkách pri múke (500 dkg namiesto 500 g)"
+    },
+    "instructions": [
+      "Jablká vopred ošúpeme, postrúhame na strúhadle a posypeme škoricovým cukrom.",
+      "Do väčšej misy dáme múku, kryštálový cukor, vajcia, prášok do pečiva, mlieko, Heru, olej a mletú škoricu. Podľa chuti môžeme pridať aj hrozienka.",
+      "Pridáme pripravené jablká a všetky prísady spolu dobre premiešame, aby vzniklo jednoliate cesto.",
+      "Cesto vylejeme na plech a dáme upiecť.",
+      "Po upečení a vychladnutí koláč bohato natrieme džemom a vrch môžeme poliať rozpustenou čokoládou."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Polohrubá múka",
+        "amount": "500 g (v orig. napísané 500 dkg)"
+      },
+      {
+        "component": "Cesto",
+        "name": "Kryštálový cukor",
+        "amount": "30 dg (300 g)"
+      },
+      {
+        "component": "Cesto",
+        "name": "Celé vajcia",
+        "amount": "3 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Prášok do pečiva",
+        "amount": "1 balíček"
+      },
+      {
+        "component": "Cesto",
+        "name": "Mlieko",
+        "amount": "1 dcl"
+      },
+      {
+        "component": "Cesto",
+        "name": "Tuk (Hera)",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Olej",
+        "amount": "1/2 dcl"
+      },
+      {
+        "component": "Cesto",
+        "name": "Mletá škorica",
+        "amount": "trochu"
+      },
+      {
+        "component": "Cesto",
+        "name": "Hrozienka",
+        "amount": "podľa chuti (voliteľné)"
+      },
+      {
+        "component": "Jablková zložka",
+        "name": "Jablká",
+        "amount": "množstvo neuvedené (od oka)"
+      },
+      {
+        "component": "Jablková zložka",
+        "name": "Škoricový cukor",
+        "amount": "1 balíček"
+      },
+      {
+        "component": "Dokončenie",
+        "name": "Džem (ľubovoľný)",
+        "amount": "na potretie"
+      },
+      {
+        "component": "Dokončenie",
+        "name": "Čokoláda (na polevu)",
+        "amount": "na poliatie"
+      }
+    ]
+  }
+]

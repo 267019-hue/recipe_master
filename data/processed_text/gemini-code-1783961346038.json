@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Olejová bábovka",
+    "description": "Klasická, nadýchaná dvojfarebná bábovka s olejom, kakaom alebo horkou čokoládou.",
+    "prep_time_minutes": 60,
+    "category": "Koláče / Bábovky",
+    "yield": "1 bábovka",
+    "metadata": {
+      "source_type": "Vytlačený dokument",
+      "paper_condition": "Preložený biely papier s jasne čitateľným textom"
+    },
+    "instructions": [
+      "Žĺtky s práškovým a vanilkovým cukrom vyšľaháme (odporúča sa aspoň 4 minútky).",
+      "Za stáleho šľahania prilievame olej, potom vlejeme vlažnú vodu.",
+      "Do zmesi preosejeme múku s práškom do pečiva a dobre premiešame.",
+      "Z bielkov si vyšľaháme tuhý sneh a zľahka ho primiešame do hotového cesta.",
+      "Formu na bábovku si vymastíme maslom a vysypeme múkou. Vlejeme do nej polovicu svetlého cesta.",
+      "Do druhej polovice cesta vmiešame 3 lyžice kakaa alebo roztopenú, nie horúcu (!) čokoládu a vlejeme ju tiež do formy.",
+      "Pečieme pri teplote 175 °C približne 35-45 minút. Radšej už po 30 minútach treba sledovať a kontrolovať špajdľou. Bábovka je upečená, keď sa cesto na špajdľu nelepí.",
+      "Po upečení necháme bábovku pár minút odpočívať vo forme a potom ju preklopíme na tácku alebo tanier a necháme vychladnúť."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto (základ)",
+        "name": "Polohrubá múka",
+        "amount": "300 g"
+      },
+      {
+        "component": "Cesto (základ)",
+        "name": "Práškový cukor",
+        "amount": "250 g"
+      },
+      {
+        "component": "Cesto (základ)",
+        "name": "Vajcia",
+        "amount": "6 ks"
+      },
+      {
+        "component": "Cesto (základ)",
+        "name": "Olej",
+        "amount": "2 dcl"
+      },
+      {
+        "component": "Cesto (základ)",
+        "name": "Vlažná voda",
+        "amount": "2 dcl"
+      },
+      {
+        "component": "Cesto (základ)",
+        "name": "Vanilkový cukor",
+        "amount": "1 balíček"
+      },
+      {
+        "component": "Cesto (základ)",
+        "name": "Prášok do pečiva",
+        "amount": "1 balíček"
+      },
+      {
+        "component": "Tmavá časť cesta",
+        "name": "Kakao alebo horká čokoláda",
+        "amount": "3 lyžice kakaa alebo 100 g čokolády"
+      },
+      {
+        "component": "Na formu",
+        "name": "Maslo a múka (na vymastenie a vysypanie)",
+        "amount": "podľa potreby"
+      }
+    ]
+  }
+]

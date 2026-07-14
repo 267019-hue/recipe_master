@@ -1,0 +1,731 @@
+[
+  {
+    "title": "Medovo-orechový koláčik",
+    "description": "Famózny vrstvený medový koláč s pečenou orechovou zmesou a bohatým krémom.",
+    "prep_time_minutes": 60,
+    "category": "Zákusky",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Vytlačený recept z internetu",
+      "website": "mimibazar.sk",
+      "note": "Text postupu na obrázku je neúplný. Končí prípravou plátov, chýba v ňom popis finálneho varenia krému a vrstvenia koláča."
+    },
+    "instructions": [
+      "Príprava cesta: Sódu bikarbónu rozmiešame v 2 lyžičkách mlieka. Na doske vypracujeme cesto zo všetkých surovín (múka, cukor, vajcia, maslo, med, mlieko so sódou) a rozdelíme ho na dve polovice.",
+      "Obe polovice cesta rozvaľkáme na veľké obdĺžniky.",
+      "Príprava orechovej zmesi: Nasekané vlašské orechy s maslom, cukrom a medom dáme na panvicu, necháme všetko rozpustiť a osmažíme dozlatova.",
+      "Pečenie prvého plátu: Jeden plát cesta upečieme na opačnej strane veľkého plechu (na papieri na pečenie) prázdny. Pečieme na 170 °C dozlatova asi 15 minút.",
+      "Pečenie druhého plátu: Na druhý surový plát cesta nanesieme pripravenú horúcu orechovú zmes a taktiež ho upečieme pri 170 °C."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Hladká múka",
+        "amount": "500 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Práškový cukor",
+        "amount": "200 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vajcia",
+        "amount": "2 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Maslo",
+        "amount": "200 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Med",
+        "amount": "2 lyžice"
+      },
+      {
+        "component": "Cesto",
+        "name": "Sóda bikarbóna",
+        "amount": "2 lyžičky"
+      },
+      {
+        "component": "Cesto",
+        "name": "Mlieko",
+        "amount": "2 lyžičky"
+      },
+      {
+        "component": "Orechová zmes",
+        "name": "Vlašské orechy (nasekané nahrubo)",
+        "amount": "300 až 350 g"
+      },
+      {
+        "component": "Orechová zmes",
+        "name": "Práškový cukor",
+        "amount": "80 g"
+      },
+      {
+        "component": "Orechová zmes",
+        "name": "Maslo",
+        "amount": "120 g"
+      },
+      {
+        "component": "Orechová zmes",
+        "name": "Med",
+        "amount": "3 lyžice"
+      },
+      {
+        "component": "Krém",
+        "name": "Mlieko",
+        "amount": "3 dcl"
+      },
+      {
+        "component": "Krém",
+        "name": "Hladká múka",
+        "amount": "1 a 1/2 lyžice"
+      },
+      {
+        "component": "Krém",
+        "name": "Solamyl (škrob)",
+        "amount": "1 a 1/2 lyžice"
+      },
+      {
+        "component": "Krém",
+        "name": "Cukor",
+        "amount": "100 g"
+      },
+      {
+        "component": "Krém",
+        "name": "Maslo",
+        "amount": "250 g"
+      },
+      {
+        "component": "Krém",
+        "name": "Vanilkový cukor",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Krém (na dochutenie)",
+        "name": "Rum",
+        "amount": "1 dcl"
+      }
+    ]
+  },
+  {
+    "title": "Kokosový kmeň",
+    "description": "Rýchla a jednoduchá nepečená kokosová cukrovinka.",
+    "prep_time_minutes": 15,
+    "category": "Nepečené dezerty",
+    "yield": "1 kmeň",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "paper_condition": "Malý kúsok papiera so škvrnami od jedla",
+      "note": "Recept neobsahuje vyslovený postup prípravy, predpokladá sa len zmiešanie surovín a tvarovanie."
+    },
+    "instructions": [
+      "Všetky suroviny (strúhaný kokos, Salko, sušené mlieko a kakao) zmiešame v miske dohromady a vypracujeme pevnú hmotu.",
+      "Z hmoty ručne vytvarujeme kmeň (valec) a necháme stuhnúť v chlade."
+    ],
+    "ingredients": [
+      {
+        "component": "Základ",
+        "name": "Strúhaný kokos",
+        "amount": "250 g"
+      },
+      {
+        "component": "Základ",
+        "name": "Salko (sladené kondenzované mlieko)",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Základ",
+        "name": "Sušené mlieko",
+        "amount": "100 g"
+      },
+      {
+        "component": "Základ",
+        "name": "Kakao",
+        "amount": "2 čajové lyžičky"
+      }
+    ]
+  },
+  {
+    "title": "Nepečená roláda / Metrový koláč",
+    "description": "Variácia bohatej nepečenej rolády plnej orechov a želé, ktorá sa chladí vo forme.",
+    "prep_time_minutes": 30,
+    "category": "Nepečené dezerty",
+    "yield": "1 forma (metrový koláč)",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "note": "Ide o podobné zloženie ako pri inej 'Nepečenej roláde', ale s odlišným postupom – hmota sa vlieva do formy vystlanej fóliou a tvaruje sa ako metrový koláč."
+    },
+    "instructions": [
+      "Nad parou rozpustíme tuk (Ceru), pridáme práškový cukor a vajcia. Miešame a varíme, kým hmota nezhustne.",
+      "Do horúcej zhustnutej hmoty primiešame kakao a nasekané orechy.",
+      "Potom pridáme všetko ostatné: hrozienka, kandizované ovocie, pomarančovú kôru, nasekané želatínové cukríky, horkú čokoládu a nalámané tortové oblátky.",
+      "Zmes dobre premiešame a necháme mierne vychladnúť.",
+      "Vychladnutú hmotu uložíme do podlhovastej formy vystlanej alobalom alebo potravinárskou fóliou (tvar na metrový koláč). Necháme stuhnúť v chlade."
+    ],
+    "ingredients": [
+      {
+        "component": "Varený základ",
+        "name": "Tuk Cera",
+        "amount": "1 kg"
+      },
+      {
+        "component": "Varený základ",
+        "name": "Práškový cukor",
+        "amount": "250 g"
+      },
+      {
+        "component": "Varený základ",
+        "name": "Celé vajcia",
+        "amount": "3 ks"
+      },
+      {
+        "component": "Prísady",
+        "name": "Kakao",
+        "amount": "3 polievkové lyžice"
+      },
+      {
+        "component": "Prísady",
+        "name": "Posekané orechy",
+        "amount": "100 g"
+      },
+      {
+        "component": "Prísady",
+        "name": "Hrozienka",
+        "amount": "100 g"
+      },
+      {
+        "component": "Prísady",
+        "name": "Kandizované ovocie",
+        "amount": "od oka"
+      },
+      {
+        "component": "Prísady",
+        "name": "Pomarančová kôra",
+        "amount": "od oka"
+      },
+      {
+        "component": "Prísady",
+        "name": "Želatínové cukríky",
+        "amount": "od oka"
+      },
+      {
+        "component": "Prísady",
+        "name": "Horká čokoláda",
+        "amount": "50 g"
+      },
+      {
+        "component": "Prísady",
+        "name": "Tortové oblátky",
+        "amount": "4 ks"
+      }
+    ]
+  },
+  {
+    "title": "Obrátený jablčník",
+    "description": "Vláčny hrnčekový koláč, ktorý sa pečie 'naruby' priamo na bohatej vrstve nastrúhaných jabĺk so škoricou.",
+    "prep_time_minutes": 45,
+    "category": "Koláče",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "unit_info": "Značka 'h.' v recepte znamená hrnček."
+    },
+    "instructions": [
+      "Plech vystelieme papierom na pečenie. Na papier nahrubo nastrúhame vrstvu jabĺk a posypeme ich škoricovým cukrom.",
+      "Príprava cesta: Žĺtka vyšľaháme s kryštálovým a vanilkovým cukrom.",
+      "K žĺtkom postupne pridávame olej a mlieko.",
+      "Následne vmiešame polohrubú múku s práškom do pečiva.",
+      "Z vaječných bielkov vyšľaháme sneh a zľahka ho primiešame do cesta.",
+      "Hotové cesto rovnomerne vylejeme na pripravené jablká na plechu.",
+      "Pečieme pri teplote 180 °C približne 20-25 minút.",
+      "Po upečení necháme vychladnúť, koláč prevrátime (aby boli jablká hore) a môžeme poliať čokoládovou polevou."
+    ],
+    "ingredients": [
+      {
+        "component": "Spodná vrstva",
+        "name": "Jablká",
+        "amount": "dostatok na pokrytie plechu"
+      },
+      {
+        "component": "Spodná vrstva",
+        "name": "Škoricový cukor",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vajcia",
+        "amount": "5 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Kryštálový cukor",
+        "amount": "1 hrnček"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vanilkový cukor",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Olej",
+        "amount": "1/2 hrnčeka"
+      },
+      {
+        "component": "Cesto",
+        "name": "Mlieko",
+        "amount": "1/2 hrnčeka"
+      },
+      {
+        "component": "Cesto",
+        "name": "Polohrubá múka",
+        "amount": "2 hrnčeky"
+      },
+      {
+        "component": "Cesto",
+        "name": "Prášok do pečiva (PDP)",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Na ozdobu",
+        "name": "Čokoládová poleva",
+        "amount": "podľa chuti"
+      }
+    ]
+  },
+  {
+    "title": "Kokosové hviezdičky",
+    "description": "Jemné kokosové vianočné pečivo zlepované ríbezľovým džemom a poliate bielou čokoládou.",
+    "prep_time_minutes": 45,
+    "category": "Suché pečivo",
+    "yield": "1-2 plechy",
+    "metadata": {
+      "source_type": "Vytlačený dokument",
+      "author_note": "Na okraji papiera je rukou napísané meno 'PEŤUŠ'"
+    },
+    "instructions": [
+      "Preosiatu múku zmiešame s práškovým cukrom a strúhaným kokosom.",
+      "Pridáme pokrájané zmäknuté maslo, žĺtok, celé vajce a rukami vypracujeme hladké cesto.",
+      "Cesto zabalíme a necháme v chlade chvíľu odpočívať.",
+      "Odpočinuté cesto rozvaľkáme na hrúbku 2 až 3 mm a formičkou z neho vykrajujeme hviezdičky.",
+      "Pečieme na plechu pri teplote 175 °C približne 10 minút.",
+      "Vždy po dve upečené hviezdičky spojíme (zlepíme) ríbezľovým džemom.",
+      "Spojené hviezdičky polejeme bielou čokoládovou polevou (bielu čokoládu rozpustíme so stuženým tukom) a ozdobíme drobnými cukríkmi."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Hladká múka",
+        "amount": "220 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Práškový cukor",
+        "amount": "120 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Strúhaný kokos",
+        "amount": "120 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Maslo",
+        "amount": "200 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Žĺtok",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Celé vajce",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Na plnenie a zdobenie",
+        "name": "Ríbezľový džem",
+        "amount": "200 g"
+      },
+      {
+        "component": "Na plnenie a zdobenie",
+        "name": "Drobné cukríky na zdobenie",
+        "amount": "podľa potreby"
+      },
+      {
+        "component": "Poleva",
+        "name": "Biela čokoláda",
+        "amount": "100 g"
+      },
+      {
+        "component": "Poleva",
+        "name": "Stužený tuk",
+        "amount": "30 g"
+      }
+    ]
+  },
+  {
+    "title": "Koláč s makovou posýpkou (od Peťuš)",
+    "description": "Výborný a rýchly hrnčekový koláč so slivkami a chrumkavou makovo-škoricovou posýpkou.",
+    "prep_time_minutes": 45,
+    "category": "Koláče",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "author_note": "PEŤUŠ - koláč - maková posýpka - výborný!",
+      "unit_info": "h = hrnček"
+    },
+    "instructions": [
+      "Vo väčšej miske nasucho zmiešame polohrubú múku, kryštálový cukor, olej a škoricový cukor. Z tejto sypkej/mrveničkovej hmoty odoberieme 1/4 bokom (bude slúžiť ako základ pre posýpku).",
+      "Do zvyšných 3/4 hmoty pridáme 1 vajce, mlieko, prášok do pečiva a vanilkový cukor. Dobre vymiešame na tekuté cesto.",
+      "Cesto vylejeme na vymastený alebo papierom vyložený plech.",
+      "Na cesto husto poukladáme slivky.",
+      "Príprava posýpky: Do odobratej 1/4 sypkej zmesi pridáme pomletý mak, škoricový cukor, kryštálový cukor a zmäknuté maslo. Rukami vypracujeme mrveničku.",
+      "Posýpku rozsypeme na vrch koláča (na slivky).",
+      "Pečieme pri 180 °C približne 30 minút."
+    ],
+    "ingredients": [
+      {
+        "component": "Základná suchá zmes",
+        "name": "Polohrubá múka",
+        "amount": "3 hrnčeky"
+      },
+      {
+        "component": "Základná suchá zmes",
+        "name": "Kryštálový cukor",
+        "amount": "1 hrnček"
+      },
+      {
+        "component": "Základná suchá zmes",
+        "name": "Olej",
+        "amount": "1/2 hrnčeka"
+      },
+      {
+        "component": "Základná suchá zmes",
+        "name": "Škoricový cukor",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Dokončenie cesta",
+        "name": "Vajce",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Dokončenie cesta",
+        "name": "Mlieko",
+        "amount": "1 hrnček"
+      },
+      {
+        "component": "Dokončenie cesta",
+        "name": "Prášok do pečiva (PDP)",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Dokončenie cesta",
+        "name": "Vanilkový cukor",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Ovocie",
+        "name": "Slivky",
+        "amount": "dostatok na pokrytie plechu"
+      },
+      {
+        "component": "Dokončenie posýpky",
+        "name": "Pomletý mak",
+        "amount": "100 g"
+      },
+      {
+        "component": "Dokončenie posýpky",
+        "name": "Škoricový cukor",
+        "amount": "podľa chuti (časť balíčka)"
+      },
+      {
+        "component": "Dokončenie posýpky",
+        "name": "Kryštálový cukor",
+        "amount": "1 polievková lyžica"
+      },
+      {
+        "component": "Dokončenie posýpky",
+        "name": "Maslo",
+        "amount": "100 g"
+      }
+    ]
+  },
+  {
+    "title": "Domáca pizza",
+    "description": "Klasické domáce kysnuté cesto na pizzu.",
+    "prep_time_minutes": 40,
+    "category": "Hlavné jedlá",
+    "yield": "2 pizze",
+    "metadata": {
+      "source_type": "Vytlačený e-mail",
+      "sender": "Konôpková Dana Bc.",
+      "date": "18. mája 2021"
+    },
+    "instructions": [
+      "Vo väčšej mise zmiešame suché prísady (polohrubá múka, krupica, hnedý cukor, sušené droždie, soľ).",
+      "Pridáme vlažnú vodu.",
+      "Cesto miesime, pokiaľ sa neodliepa od okraja misy.",
+      "Vypracované cesto necháme 10 minút odležať.",
+      "Cesto rozdelíme na 2 rovnaké časti.",
+      "Z každej polovice vyvaľkáme/vytvarujeme tenký kruh.",
+      "Povrch cesta potrieme kečupom, posypeme pizza korením a poukladáme prísady podľa chuti (šunka, syr, olivy, kukurica, šampiňóny a pod.).",
+      "Pečieme v prudko vyhriatej rúre na 250 stupňoch približne 8-10 minút."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Polohrubá múka",
+        "amount": "400 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Krupica",
+        "amount": "100 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Hnedý cukor",
+        "amount": "1 čajová lyžička"
+      },
+      {
+        "component": "Cesto",
+        "name": "Sušené droždie",
+        "amount": "1 balíček"
+      },
+      {
+        "component": "Cesto",
+        "name": "Soľ",
+        "amount": "štipka"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vlažná voda",
+        "amount": "300 ml"
+      },
+      {
+        "component": "Obloha",
+        "name": "Kečup",
+        "amount": "na potretie"
+      },
+      {
+        "component": "Obloha",
+        "name": "Pizza korenie",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Obloha",
+        "name": "Prísady (šunka, syr, olivy, kukurica, šampiňóny)",
+        "amount": "podľa chuti"
+      }
+    ]
+  },
+  {
+    "title": "Otrubové koláčiky",
+    "description": "Slané pečivo s obsahom zdravých otrúb, s maslovo-žĺtkovou plnkou vo vnútri.",
+    "prep_time_minutes": 60,
+    "category": "Slané pečivo",
+    "yield": "Niekoľko plechov koláčikov",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "note": "Recept obsahuje výhradne zoznam surovín. Postup prípravy, kysnutia a tvarovania nie je uvedený."
+    },
+    "instructions": [
+      "Postup prípravy nie je v recepte uvedený. Suroviny na cesto sa zrejme spracujú na klasické kysnuté cesto, ktoré sa naplní plnkou a pred pečením sa potrie vajcom a posype sezamom alebo rascou."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Hladká múka",
+        "amount": "2,5 hrnčeka"
+      },
+      {
+        "component": "Cesto",
+        "name": "Otruby",
+        "amount": "1 hrnček"
+      },
+      {
+        "component": "Cesto",
+        "name": "Soľ",
+        "amount": "1 čajová lyžička"
+      },
+      {
+        "component": "Cesto",
+        "name": "Mlieko",
+        "amount": "3,5 dcl"
+      },
+      {
+        "component": "Cesto",
+        "name": "Olej",
+        "amount": "1,5 dcl"
+      },
+      {
+        "component": "Cesto",
+        "name": "Droždie",
+        "amount": "1 kocka"
+      },
+      {
+        "component": "Plnka",
+        "name": "Tuk (Hera)",
+        "amount": "180 g"
+      },
+      {
+        "component": "Plnka",
+        "name": "Vaječné žĺtka",
+        "amount": "2 ks"
+      },
+      {
+        "component": "Plnka",
+        "name": "Soľ",
+        "amount": "štipka"
+      },
+      {
+        "component": "Dokončenie",
+        "name": "Vajce na potretie",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Dokončenie",
+        "name": "Sezam / rasca na posypanie",
+        "amount": "podľa chuti"
+      }
+    ]
+  },
+  {
+    "title": "Cuketový koláč",
+    "description": "Slaný koláč na plech z nastrúhanej cukety, syra a salámy.",
+    "prep_time_minutes": 45,
+    "category": "Slané pečivo / Hlavné jedlá",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "note": "Recept neobsahuje postup. Pri tvrdom syre chýba jednotka (pravdepodobne ide o dkg, čiže 150g). Na papieri sa nachádza nesúvisiaci text: 'LYŽE MAŤKO 25 EURO, 4008806947/7500'."
+    },
+    "instructions": [
+      "Postup prípravy nie je v recepte uvedený. Všetky suroviny sa pravdepodobne zmiešajú dokopy, vylejú na plech a upečú ako slaný koláč (nákyp)."
+    ],
+    "ingredients": [
+      {
+        "component": "Základ",
+        "name": "Cuketa",
+        "amount": "400 g"
+      },
+      {
+        "component": "Základ",
+        "name": "Saláma",
+        "amount": "150 g"
+      },
+      {
+        "component": "Základ",
+        "name": "Tvrdý syr",
+        "amount": "15 (zrejme dkg/150 g)"
+      },
+      {
+        "component": "Základ",
+        "name": "Olej",
+        "amount": "1 dcl"
+      },
+      {
+        "component": "Základ",
+        "name": "Hrubá múka",
+        "amount": "200 g"
+      },
+      {
+        "component": "Základ",
+        "name": "Prášok do pečiva (PDP)",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Základ",
+        "name": "Celé vajcia",
+        "amount": "3 ks"
+      },
+      {
+        "component": "Dochutenie",
+        "name": "Veľká cibuľa",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Dochutenie",
+        "name": "Cesnak",
+        "amount": "3-5 strúčikov"
+      },
+      {
+        "component": "Dochutenie",
+        "name": "Korenie (peper)",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Dochutenie",
+        "name": "Vegeta",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Dochutenie",
+        "name": "Soľ",
+        "amount": "podľa chuti"
+      }
+    ]
+  },
+  {
+    "title": "Keksy s makom",
+    "description": "Jednoduché suché pečivo s obsahom celého maku a škorice.",
+    "prep_time_minutes": 30,
+    "category": "Suché pečivo",
+    "yield": "1-2 plechy",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "note": "Recept obsahuje iba zoznam surovín, bez postupu prípravy. Smetol bol historický druh margarínu/tuku na pečenie."
+    },
+    "instructions": [
+      "Postup prípravy nie je v recepte uvedený. Suroviny sa pravdepodobne spracujú na linecké/krehké cesto, z ktorého sa tvarujú alebo vykrajujú keksy a pečú v rúre."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Hladká múka",
+        "amount": "45 dkg"
+      },
+      {
+        "component": "Cesto",
+        "name": "Tuk na pečenie (Smetol / Hera)",
+        "amount": "30 dkg"
+      },
+      {
+        "component": "Cesto",
+        "name": "Práškový cukor",
+        "amount": "15 dkg"
+      },
+      {
+        "component": "Cesto",
+        "name": "Celý mak",
+        "amount": "15 dkg"
+      },
+      {
+        "component": "Cesto",
+        "name": "Škorica",
+        "amount": "1 lyžička"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vanilkový cukor",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Soľ",
+        "amount": "trocha"
+      },
+      {
+        "component": "Cesto",
+        "name": "Sóda bikarbóna",
+        "amount": "štipka / podľa uváženia"
+      }
+    ]
+  }
+]

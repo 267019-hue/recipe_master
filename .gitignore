@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+logs/
+data/*.db
+data/raw_photos/
+data/raw_images/
+.idea/
+.vscode/
+.cursor/

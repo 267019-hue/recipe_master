@@ -1,0 +1,12 @@
+python-telegram-bot
+google-genai
+python-dotenv
+aiosqlite
+protobuf<5,>=3.20.2
+grpcio~=1.60.0
+grpcio-status~=1.60.0
+cryptography
+pyopenssl
+pydantic
+beautifulsoup4
+requests

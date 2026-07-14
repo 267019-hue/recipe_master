@@ -1,0 +1,284 @@
+[
+  {
+    "title": "Griláž bez Salka",
+    "description": "Tradičný nepečený dezert z karamelu, orechov a tortových oblátok.",
+    "prep_time_minutes": 30,
+    "category": "Dezerty",
+    "instructions": "Cukor upálime na karamel, pridáme Heru a šľahačku (vmiešame) a necháme zhustnúť. Pridáme mleté orechy. Ešte teplú zmes natrieme na 3 tortové oblátky a zaťažíme na pár hodín.",
+    "ingredients": [
+      {
+        "name": "Kryštálový cukor",
+        "amount": "30 dkg"
+      },
+      {
+        "name": "Hera (alebo iný tuk/maslo)",
+        "amount": "25 dkg"
+      },
+      {
+        "name": "Šľahačka",
+        "amount": "1 ks"
+      },
+      {
+        "name": "Mleté orechy",
+        "amount": "20 dkg"
+      },
+      {
+        "name": "Tortové oblátky",
+        "amount": "3 ks"
+      }
+    ]
+  },
+  {
+    "title": "Orechový koláč",
+    "description": "Chutný orechový koláč s bohatou kávovou plnkou.",
+    "prep_time_minutes": 45,
+    "category": "Koláče",
+    "instructions": "Krok 1 (Cesto): Z bielkov vyšľahať tuhý sneh, pridať práškový cukor, 4 žĺtky a poriadne miešať. Potom zľahka primiešať mleté orechy s práškom do pečiva. Krok 2: Vyliať na plech a nechať piecť na 180 °C asi 15-20 minút. Krok 3 (Plnka): Maslo vymiešať s práškovým cukrom a žĺtkami. Do hmoty vmiešať silnú zrnkovú kávu a pridať 2-3 lyžice studenej kávy. Krok 4: Plnku natrieme na upečený a vychladnutý koláč a vrch posypeme strúhanou čokoládou.",
+    "ingredients": [
+      {
+        "name": "Bielky (cesto)",
+        "amount": "6 ks"
+      },
+      {
+        "name": "Práškový cukor (cesto)",
+        "amount": "20 dkg"
+      },
+      {
+        "name": "Žĺtky (cesto)",
+        "amount": "4 ks"
+      },
+      {
+        "name": "Mleté orechy (cesto)",
+        "amount": "20 dkg"
+      },
+      {
+        "name": "Prášok do pečiva (cesto)",
+        "amount": "1/2 balíčka"
+      },
+      {
+        "name": "Maslo (plnka)",
+        "amount": "1/4 kg"
+      },
+      {
+        "name": "Práškový cukor (plnka)",
+        "amount": "15 dkg"
+      },
+      {
+        "name": "Žĺtky (plnka)",
+        "amount": "2 ks"
+      },
+      {
+        "name": "Studená silná zrnková káva (plnka)",
+        "amount": "2-3 lyžice"
+      },
+      {
+        "name": "Čokoláda (na posypanie)",
+        "amount": "podľa chuti"
+      }
+    ]
+  },
+  {
+    "title": "Cookies",
+    "description": "Chrumkavé domáce sušienky s ovsenými vločkami, čokoládou a sušeným ovocím.",
+    "prep_time_minutes": 35,
+    "category": "Sladké pečivo / Sušienky",
+    "instructions": "Krok 1: Maslo rozpustíme a vychladnuté vymiešame s cukrom, vanilkovým cukrom a vajcami. Krok 2: Múku zmiešame s práškom do pečiva, všetkými ovsenými vločkami a vareškou spracujeme s maslovou zmesou na cesto. Krok 3: Čokoládu, sušené ovocie (hrozienka, marhule) a orechy posekáme na kúsky a primiešame do cesta. Krok 4: Na plech vyložený papierom na pečenie ukladáme malou lyžičkou kôpky cesta (nie veľmi blízko seba). Krok 5: V stredne vyhriatej rúre upečieme do ružova.",
+    "ingredients": [
+      {
+        "name": "Tuk (Hera, Palmarin a pod.)",
+        "amount": "25 dg"
+      },
+      {
+        "name": "Polohrubá múka",
+        "amount": "25 dg"
+      },
+      {
+        "name": "Ovsené vločky",
+        "amount": "200 dg"
+      },
+      {
+        "name": "Kryštálový cukor",
+        "amount": "15 dg"
+      },
+      {
+        "name": "Vanilkový cukor",
+        "amount": "1 balenie"
+      },
+      {
+        "name": "Prášok do pečiva",
+        "amount": "1 balenie"
+      },
+      {
+        "name": "Vajce",
+        "amount": "3 ks"
+      },
+      {
+        "name": "Čokoláda",
+        "amount": "10 dg"
+      },
+      {
+        "name": "Hrozienka, sušené marhule, orechy",
+        "amount": "podľa chuti"
+      }
+    ]
+  },
+  {
+    "title": "Zamatová torta",
+    "description": "Bohatá torta s kakaovým korpusom a dvoma druhmi plnky.",
+    "prep_time_minutes": 60,
+    "category": "Torty",
+    "instructions": "Krok 1 (Cesto): Bielka s cukrom vyšľaháme do tuha. Po jednom pridávame žĺtka a nakoniec zľahka primiešame múku, sódu bikarbónu a kakao. Krok 2: Pečieme vo forme na 180 °C 8 minút, potom formu zakryjeme papierom a pečieme ďalších 8 minút. Krok 3 (Plnka): Z mlieka, múky a vajca uvaríme hustú kašu. Do vlažnej kaše primiešame maslo a rozdelíme ju na 2 polovice. Krok 4: Do 1. polovice plnky pridáme vanilkový cukor, do 2. polovice plnky pridáme kakao a práškový cukor. Krok 5: Korpus rozrežeme na 3 časti, naplníme plnkami a vrch polejeme pripravenou tmavou a bielou polevou (rozpustená čokoláda s maslom/olejom).",
+    "ingredients": [
+      {
+        "name": "Vaječné bielky (cesto)",
+        "amount": "3 ks"
+      },
+      {
+        "name": "Kryštálový cukor (cesto)",
+        "amount": "3 PL"
+      },
+      {
+        "name": "Kakao (cesto)",
+        "amount": "2 PL"
+      },
+      {
+        "name": "Sóda bikarbóna (cesto)",
+        "amount": "1/2 ČL"
+      },
+      {
+        "name": "Polohrubá múka (cesto)",
+        "amount": "1 PL"
+      },
+      {
+        "name": "Mlieko (plnka)",
+        "amount": "1/2 l"
+      },
+      {
+        "name": "Celé vajce (plnka)",
+        "amount": "1 ks"
+      },
+      {
+        "name": "Maslo (plnka)",
+        "amount": "250 g"
+      },
+      {
+        "name": "Vanilkový cukor (plnka)",
+        "amount": "1 ks"
+      },
+      {
+        "name": "Práškový cukor (plnka)",
+        "amount": "5 PL"
+      },
+      {
+        "name": "Kakao (plnka)",
+        "amount": "2 PL"
+      },
+      {
+        "name": "Polohrubá múka (plnka)",
+        "amount": "5 PL"
+      },
+      {
+        "name": "Maslo (tmavá poleva)",
+        "amount": "50 g"
+      },
+      {
+        "name": "Horká čokoláda (tmavá poleva)",
+        "amount": "100 g"
+      },
+      {
+        "name": "Biela čokoláda (biela poleva)",
+        "amount": "10 g"
+      },
+      {
+        "name": "Olej (biela poleva)",
+        "amount": "1-2 PL"
+      }
+    ]
+  },
+  {
+    "title": "Rožky z droždia",
+    "description": "Domáce, čerstvé a vláčne pekárenské rožky z kysnutého cesta.",
+    "prep_time_minutes": 100,
+    "category": "Slané pečivo",
+    "instructions": "Krok 1: Múku preosejeme. Urobíme v nej jamku, vlejeme vlažnú vodu, rozmrvené droždie, cukor a necháme kvások naštartovať. Krok 2: Pridáme soľ, maslo a vymiesime hladké cesto, ktoré sa odliepa od misy (ak treba, dosypeme múku). Necháme 30 minút kysnúť pod vlhkou utierkou. Krok 3: Cesto rozdelíme na 10 častí, vytvarujeme do guľôčok a necháme 5 minút oddychovať. Krok 4: Na nepomúčenej doske valčekom vytvarujeme trojuholníky, ktoré od najširšej časti zrolujeme do špica na tvar rožka. Krok 5: Dáme na plech s papierom na pečenie, prikryjeme fóliou a necháme 40 minút vykysnúť. Krok 6: Rúru vyhrejeme na 250 °C. Na dno rúry dáme starý plech. Rožky vložíme do rúry a na spodný plech vylejeme asi 2 dl teplej vody pre paru. Hneď zatvoríme. Krok 7: Pečieme 10-15 minút dozlatista. Po vybratí pofŕkame vodou z rozprašovača a necháme vychladnúť na mriežke.",
+    "ingredients": [
+      {
+        "name": "Hladká múka",
+        "amount": "500 g"
+      },
+      {
+        "name": "Voda (alebo mlieko)",
+        "amount": "260-270 g"
+      },
+      {
+        "name": "Maslo",
+        "amount": "1 lyžica"
+      },
+      {
+        "name": "Soľ",
+        "amount": "2 lyžičky"
+      },
+      {
+        "name": "Cukor",
+        "amount": "1 lyžička"
+      },
+      {
+        "name": "Čerstvé droždie (alebo 1 vrecko sušeného)",
+        "amount": "1/2 kocky"
+      }
+    ]
+  },
+  {
+    "title": "Nepečená roláda",
+    "description": "Sladká nepečená roláda s bohatou plnkou z orechov, ovocia a čokolády.",
+    "prep_time_minutes": 25,
+    "category": "Nepečené dezerty",
+    "instructions": "Krok 1: Tuk IVA, práškový cukor a vajcia spoločne zohrievame, kým zmes nezhustne. Krok 2: Do zmesi postupne pridáme kakao, posekané orechy, hrozienka, kandizované ovocie, pomarančovú kôru, na kúsky nakrájané želatínové cukríky a horkú čokoládu. Krok 3: Všetko spolu dobre premiešame. Krok 4: Zmes necháme mierne vychladnúť a následne ju rovnomerne rozotrieme na 4 štvorcové oblátky, z ktorých potom tvarujeme roládu.",
+    "ingredients": [
+      {
+        "name": "Tuk IVA",
+        "amount": "1 kg"
+      },
+      {
+        "name": "Práškový cukor",
+        "amount": "1/4 kg"
+      },
+      {
+        "name": "Celé vajcia",
+        "amount": "3 ks"
+      },
+      {
+        "name": "Kakao",
+        "amount": "3 lyžice"
+      },
+      {
+        "name": "Posekané orechy",
+        "amount": "100 g"
+      },
+      {
+        "name": "Hrozienka",
+        "amount": "100 g"
+      },
+      {
+        "name": "Kandizované ovocie",
+        "amount": "od oka"
+      },
+      {
+        "name": "Pomarančová kôra",
+        "amount": "od oka"
+      },
+      {
+        "name": "Želatínové cukríky (medvedíky, nakrájané na 4cm)",
+        "amount": "hrsť"
+      },
+      {
+        "name": "Horká čokoláda",
+        "amount": "50 g"
+      },
+      {
+        "name": "Štvorcové oblátky",
+        "amount": "4 ks"
+      }
+    ]
+  }
+]

@@ -1,0 +1,782 @@
+[
+  {
+    "title": "Rýchly koláč - Piešťany",
+    "description": "Rýchly a jednoduchý ovocný koláč na plech s mrveničkou, pôvodom z Piešťan.",
+    "prep_time_minutes": 45,
+    "category": "Koláče",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "paper_condition": "Mierne fľakatý papier"
+    },
+    "instructions": [
+      "Vymiešame Heru s kryštálovým cukrom, 4 žĺtkami, mliekom, polohrubou múkou a práškom do pečiva.",
+      "Zo 4 bielkov vyšľaháme tuhý sneh a zľahka ho primiešame do vypracovaného cesta.",
+      "Cesto vylejeme na vymastený plech a na vrch poukladáme rôzne ovocie podľa chuti.",
+      "Z masla, cukru a múky prstami vypracujeme mrveničku a bohato ňou posypeme celý koláč.",
+      "Dáme upiecť do vyhriatej rúry."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Tuk (Hera)",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Kryštálový cukor",
+        "amount": "25 dkg"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vaječné žĺtky",
+        "amount": "4 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vaječné bielky (sneh)",
+        "amount": "4 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Prášok do pečiva",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Mlieko",
+        "amount": "4 lyžice"
+      },
+      {
+        "component": "Cesto",
+        "name": "Polohrubá múka",
+        "amount": "35 dkg"
+      },
+      {
+        "component": "Na vrch",
+        "name": "Rôzne ovocie",
+        "amount": "podľa chuti (dostatok na pokrytie plechu)"
+      },
+      {
+        "component": "Mrvenička",
+        "name": "Maslo",
+        "amount": "od oka"
+      },
+      {
+        "component": "Mrvenička",
+        "name": "Cukor",
+        "amount": "od oka"
+      },
+      {
+        "component": "Mrvenička",
+        "name": "Múka",
+        "amount": "od oka"
+      }
+    ]
+  },
+  {
+    "title": "Medovníky",
+    "description": "Klasické vianočné medovníky s presnými inštrukciami na vypracovanie a pečenie.",
+    "prep_time_minutes": 120,
+    "category": "Suché pečivo / Medovníky",
+    "yield": "Viac plechov (podľa veľkosti vykrajovačiek)",
+    "metadata": {
+      "source_type": "Vytlačený recept s ručne dopísanými poznámkami",
+      "note": "Papier obsahuje perom dopísané prepočty na 1,5-násobok, 2-násobok a 2,5-násobok dávky (pre 1 kg múky)."
+    },
+    "instructions": [
+      "Pracujeme v miske. Vajcia, med, tuk (Heru) a cukor spoločne vyšľaháme ručným šľahačom.",
+      "Pridáme koreniny (drvené klinčeky, škoricu, perníkové korenie, prášok do perníka) a sódu bikarbónu a dobre premiešame.",
+      "Následne pridáme múku a ručne vypracujeme hladké a pružné cesto.",
+      "Cesto prikryjeme a necháme v miske odpočívať v chladničke ideálne 12 až 24 hodín.",
+      "Odpočinuté cesto rozvaľkáme na doske na hrúbku cca 1/2 cm a vykrajujeme požadované tvary.",
+      "Vykrojené tvary ukladáme na plech pomastený Cerou (alebo vyložený papierom na pečenie).",
+      "Pečieme približne 5 minút pri teplote 200 °C.",
+      "Ihneď po upečení, kým sú medovníky ešte horúce, ich potrieme rozšľahaným vajcom pre krásny lesk."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto (základná dávka)",
+        "name": "Práškový cukor",
+        "amount": "140 g"
+      },
+      {
+        "component": "Cesto (základná dávka)",
+        "name": "Hladká múka",
+        "amount": "400 g"
+      },
+      {
+        "component": "Cesto (základná dávka)",
+        "name": "Tuk (Hera)",
+        "amount": "100 g"
+      },
+      {
+        "component": "Cesto (základná dávka)",
+        "name": "Celé vajcia",
+        "amount": "2 ks"
+      },
+      {
+        "component": "Cesto (základná dávka)",
+        "name": "Med",
+        "amount": "3 polievkové lyžice"
+      },
+      {
+        "component": "Cesto (základná dávka)",
+        "name": "Sóda bikarbóna",
+        "amount": "1 kávová lyžička"
+      },
+      {
+        "component": "Cesto (základná dávka)",
+        "name": "Podrvené klinčeky",
+        "amount": "3 ks"
+      },
+      {
+        "component": "Cesto (základná dávka)",
+        "name": "Mletá škorica",
+        "amount": "1 kávová lyžička"
+      },
+      {
+        "component": "Cesto (základná dávka)",
+        "name": "Perníkové korenie",
+        "amount": "1 kávová lyžička"
+      },
+      {
+        "component": "Cesto (základná dávka)",
+        "name": "Prášok do perníka",
+        "amount": "trochu"
+      },
+      {
+        "component": "Na potretie",
+        "name": "Vajce",
+        "amount": "1 ks"
+      }
+    ]
+  },
+  {
+    "title": "Milka Torta",
+    "description": "Rýchla a obľúbená hrnčeková torta z Granka s bohatou polevou z pravej mliečnej čokolády Milka a smotany.",
+    "prep_time_minutes": 45,
+    "category": "Torty",
+    "yield": "1 torta",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "note": "Recept neobsahuje postup, len strohý výpis surovín."
+    },
+    "instructions": [
+      "V miske zmiešame všetky suroviny na korpus (vajcia, olej, Granko, cukor, múku a prášok do pečiva).",
+      "Cesto vylejeme do vymastenej tortovej formy a upečieme.",
+      "Vychladnutý korpus môžeme podľa chuti pokvapkať uvarenou kávou a potrieť džemom.",
+      "Na polevu zohrejeme smotanu na šľahanie (nesmie vrieť) a rozpustíme v nej mliečnu čokoládu Milka (vytvoríme ganache).",
+      "Mierne vychladnutú a hustnúcu polevu vylejeme na tortu a necháme stuhnúť."
+    ],
+    "ingredients": [
+      {
+        "component": "Korpus",
+        "name": "Polohrubá múka",
+        "amount": "1 hrnček"
+      },
+      {
+        "component": "Korpus",
+        "name": "Kryštálový cukor",
+        "amount": "1 hrnček"
+      },
+      {
+        "component": "Korpus",
+        "name": "Granko",
+        "amount": "1 hrnček"
+      },
+      {
+        "component": "Korpus",
+        "name": "Olej",
+        "amount": "1 hrnček"
+      },
+      {
+        "component": "Korpus",
+        "name": "Vajcia",
+        "amount": "5 ks"
+      },
+      {
+        "component": "Korpus",
+        "name": "Prášok do pečiva",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Dochutenie korpusu",
+        "name": "Káva",
+        "amount": "podľa potreby (na poliatie)"
+      },
+      {
+        "component": "Dochutenie korpusu",
+        "name": "Džem",
+        "amount": "podľa potreby (na potretie)"
+      },
+      {
+        "component": "Poleva",
+        "name": "Smotana na šľahanie",
+        "amount": "250 ml"
+      },
+      {
+        "component": "Poleva",
+        "name": "Mliečna čokoláda Milka",
+        "amount": "250 g"
+      }
+    ]
+  },
+  {
+    "title": "Čalamáda",
+    "description": "Tradičná domáca zeleninová čalamáda z kapusty, papriky a mrkvy, sterilizovaná v sladkokyslom náleve s prípravkom Deko.",
+    "prep_time_minutes": 60,
+    "category": "Zaváraniny",
+    "yield": "Cca 9 kg čalamády (viacero pohárov)",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka"
+    },
+    "instructions": [
+      "Všetku zeleninu (kapustu, papriku, feferónky, cibuľu, mrkvu) očistíme a nakrájame alebo nastrúhame na tenké rezance.",
+      "Vo veľkej nádobe zeleninu zmiešame s cukrom, octom a prípravkom na zaváranie (Deko).",
+      "Všetko dôkladne premiešame a necháme stáť pri izbovej teplote 24 hodín, aby zelenina pustila vlastnú šťavu.",
+      "Na druhý deň plníme čalamádu do čistých zaváracích pohárov aj so šťavou, poháre dobre uzavrieme a sterilizujeme."
+    ],
+    "ingredients": [
+      {
+        "component": "Zelenina",
+        "name": "Kapusta",
+        "amount": "5 kg"
+      },
+      {
+        "component": "Zelenina",
+        "name": "Paprika",
+        "amount": "2 kg"
+      },
+      {
+        "component": "Zelenina",
+        "name": "Feferónky",
+        "amount": "6 ks"
+      },
+      {
+        "component": "Zelenina",
+        "name": "Cibuľa",
+        "amount": "1 kg"
+      },
+      {
+        "component": "Zelenina",
+        "name": "Mrkva",
+        "amount": "1 kg"
+      },
+      {
+        "component": "Nálevové zložky",
+        "name": "Cukor",
+        "amount": "500 g"
+      },
+      {
+        "component": "Nálevové zložky",
+        "name": "Ocot",
+        "amount": "0,5 l"
+      },
+      {
+        "component": "Nálevové zložky",
+        "name": "Prípravok na zaváranie (Deko)",
+        "amount": "1 balenie"
+      }
+    ]
+  },
+  {
+    "title": "Ružomberský perník",
+    "description": "Tradičný domáci perník s medom, koreninami a slivkovým lekvárom.",
+    "prep_time_minutes": 50,
+    "category": "Koláče / Perníky",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "paper_condition": "Veľmi fľakatý a ťažko čitateľný papier",
+      "note": "Postup v spodnej časti lístka je pre fľaky extrémne ťažko čitateľný, zachované sú hlavne suroviny a pravdepodobná prítomnosť slivkového lekváru a orechov."
+    },
+    "instructions": [
+      "V miske zmiešame suché suroviny: hladkú múku, práškový a vanilkový cukor, sódu bikarbónu, podrvený klinček a mletú škoricu.",
+      "Pridáme med, zmäknuté maslo (alebo margarín), vajcia a vypracujeme perníkové cesto.",
+      "Cesto vylejeme/rozotrieme na plech, vrch podľa chuti potrieme slivkovým lekvárom a posypeme sekanými orechami.",
+      "Upečieme v rúre."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Vanilkový cukor",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Med",
+        "amount": "4 lyžice"
+      },
+      {
+        "component": "Cesto",
+        "name": "Práškový cukor",
+        "amount": "250 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Maslo alebo margarín",
+        "amount": "100 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Hladká múka",
+        "amount": "600 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Celé vajcia",
+        "amount": "3 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Sóda bikarbóna",
+        "amount": "1 zarovnaná lyžička"
+      },
+      {
+        "component": "Cesto",
+        "name": "Klinček (podrvený)",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Mletá škorica",
+        "amount": "1 štipka"
+      },
+      {
+        "component": "Dochutenie a zdobenie",
+        "name": "Slivkový lekvár",
+        "amount": "cca 3 lyžice (odhad z nečitateľného textu)"
+      },
+      {
+        "component": "Dochutenie a zdobenie",
+        "name": "Orechy",
+        "amount": "podľa chuti na posypanie"
+      }
+    ]
+  },
+  {
+    "title": "Výborný jablkový koláč \"SUPER\"",
+    "description": "Sviatočný vrstvený koláč s dvojfarebným cestom, džemom, kokosovou plnkou, bohatou vrstvou jabĺk a žĺtkovou polevou.",
+    "prep_time_minutes": 90,
+    "category": "Zákusky / Koláče",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Strojopis na papieri",
+      "paper_condition": "Zažltnutý papier s drobnými fľakmi"
+    },
+    "instructions": [
+      "Príprava cesta: Všetky suroviny na cesto zmiešame a vypracujeme cesto. Rozdelíme ho na dve rovnaké polovice.",
+      "Do jednej polovice cesta vmiešame 2 polievkové lyžice kakaa (vznikne tmavé cesto).",
+      "Svetlé (biele) cesto rozvaľkáme a prenesieme na vymastený plech. Na plechu ho jemne potrieme džemom.",
+      "Kokosová vrstva: Z 4 bielkov vyšľaháme tuhý sneh, zašľaháme doň 15 dkg cukru a následne zľahka primiešame kokos (v texte sa spomína aj trochu múky, ktorá ale v rozpise chýba). Kokosovú hmotu rovnomerne rozotrieme na biele cesto s džemom.",
+      "Jablková vrstva: Jablká očistíme a nastrúhame. Opatrne ich navrstvíme a rozotrieme priamo na vrstvu kokosovej plnky.",
+      "Tmavé kakaové cesto vyvaľkáme, zakryjeme ním vrstvu jabĺk a povrch na viacerých miestach popicháme vidličkou. Koláč dáme upiecť.",
+      "Príprava polevy: Kým sa koláč pečie, z 4 žĺtkov, práškového cukru a trochy rumu vyšľaháme hustú žĺtkovú polevu.",
+      "Ihneď po upečení vytiahneme koláč z rúry a polevu vylejeme a rozotrieme priamo na horúci koláč."
+    ],
+    "ingredients": [
+      {
+        "component": "Základné cesto",
+        "name": "Polohrubá múka",
+        "amount": "40 dkg"
+      },
+      {
+        "component": "Základné cesto",
+        "name": "Vajcia",
+        "amount": "2 ks"
+      },
+      {
+        "component": "Základné cesto",
+        "name": "Tuk (Smetol alebo iný rastlinný tuk)",
+        "amount": "1 ks (250g)"
+      },
+      {
+        "component": "Základné cesto",
+        "name": "Vanilkový cukor",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Základné cesto",
+        "name": "Kypriaci prášok",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Základné cesto",
+        "name": "Práškový cukor",
+        "amount": "2 polievkové lyžice"
+      },
+      {
+        "component": "Do tmavej polovice cesta",
+        "name": "Kakao",
+        "amount": "2 polievkové lyžice"
+      },
+      {
+        "component": "Kokosová vrstva",
+        "name": "Vaječné bielky",
+        "amount": "4 ks"
+      },
+      {
+        "component": "Kokosová vrstva",
+        "name": "Kryštálový cukor",
+        "amount": "15 dkg"
+      },
+      {
+        "component": "Kokosová vrstva",
+        "name": "Kokos",
+        "amount": "12,5 dkg"
+      },
+      {
+        "component": "Na potretie bieleho cesta",
+        "name": "Džem",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Jablková vrstva",
+        "name": "Jablká",
+        "amount": "1 kg"
+      },
+      {
+        "component": "Žĺtková poleva",
+        "name": "Vaječné žĺtky",
+        "amount": "4 ks"
+      },
+      {
+        "component": "Žĺtková poleva",
+        "name": "Práškový cukor",
+        "amount": "15 dkg"
+      },
+      {
+        "component": "Žĺtková poleva",
+        "name": "Rum",
+        "amount": "trochu"
+      }
+    ]
+  },
+  {
+    "title": "Klobásy (Recept - Starká)",
+    "description": "Tradičný rodinný recept na koreninovú zmes do domácich klobás (s prepočtami pre 20 kg a 5 kg mäsa).",
+    "prep_time_minutes": 120,
+    "category": "Mäsové výrobky",
+    "yield": "20 kg alebo 5 kg klobás",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "note": "Ide iba o zoznam korenín s tabuľkovým prepočtom pre rôznu gramáž mäsa. Postup nie je uvedený."
+    },
+    "instructions": [
+      "Zoznam ingrediencií ukazuje pomer korenín na výrobu domácich klobás.",
+      "Bravčové mäso sa pomelie na požadovanú hrúbku, zmieša sa s uvedenými koreninami, dôkladne sa vymiesi a následne sa plní do bravčových čriev."
+    ],
+    "ingredients": [
+      {
+        "component": "Na 20 kg mäsa",
+        "name": "Cesnak",
+        "amount": "140 g"
+      },
+      {
+        "component": "Na 20 kg mäsa",
+        "name": "Korenie čierne (peper)",
+        "amount": "80 g"
+      },
+      {
+        "component": "Na 20 kg mäsa",
+        "name": "Rasca",
+        "amount": "40 g"
+      },
+      {
+        "component": "Na 20 kg mäsa",
+        "name": "Sladká paprika",
+        "amount": "280 g"
+      },
+      {
+        "component": "Na 20 kg mäsa",
+        "name": "Soľ",
+        "amount": "400 g (odhad z nejasného zápisu)"
+      },
+      {
+        "component": "Na 20 kg mäsa",
+        "name": "Pálivá paprika",
+        "amount": "80 g"
+      },
+      {
+        "component": "Na 5 kg mäsa",
+        "name": "Cesnak",
+        "amount": "28 g"
+      },
+      {
+        "component": "Na 5 kg mäsa",
+        "name": "Korenie čierne (peper)",
+        "amount": "16 g"
+      },
+      {
+        "component": "Na 5 kg mäsa",
+        "name": "Rasca",
+        "amount": "8 g"
+      },
+      {
+        "component": "Na 5 kg mäsa",
+        "name": "Sladká paprika",
+        "amount": "56 g"
+      },
+      {
+        "component": "Na 5 kg mäsa",
+        "name": "Soľ",
+        "amount": "100 g (zápis v origináli je ťažko čitateľný)"
+      },
+      {
+        "component": "Na 5 kg mäsa",
+        "name": "Pálivá paprika",
+        "amount": "16 g"
+      }
+    ]
+  },
+  {
+    "title": "Punčový rez (Pečie celé Slovensko)",
+    "description": "Recept na slávny punčový rez z televíznej show, pripravovaný vo štvorcovom ráfiku s domácou punčovinou a malinovou polevou.",
+    "prep_time_minutes": 90,
+    "category": "Zákusky / Rezy",
+    "yield": "1 štvorcová forma (20x20 cm)",
+    "metadata": {
+      "source_type": "Vytlačený dokument",
+      "author_note": "V prípade pečenia na klasickom veľkom plechu treba použiť dvojnásobné množstvo surovín."
+    },
+    "instructions": [
+      "Príprava korpusu: Vyšľaháme bielky a postupne po lyžiciach pridávame cukor, žĺtky, vanilkový cukor a múku.",
+      "Cesto nalejeme do štvorcového ráfika (20 x 20 cm) obaleného zospodu alobalom, ktorý je uložený na plechu s papierom na pečenie.",
+      "Pečieme v rúre vyhriatej na 170-180 °C približne 30-40 minút.",
+      "Upečený korpus necháme vychladnúť a následne ho horizontálne prekrojíme na tri rovnaké časti.",
+      "Spodnú časť korpusu natrieme džemom a vložíme naspäť do ráfika.",
+      "Príprava punčoviny: Všetky suroviny na punčovinu (voda, pyré, sirup, šťavy, rum, aróma, škorica) spolu prevaríme v hrnci, precedíme a necháme vychladnúť.",
+      "Stredný plát korpusu namočíme do pripravenej punčoviny a opatrne ho položíme na džemom natretý spodný plát v ráfiku.",
+      "Na to uložíme posledný (vrchný) plát, ktorý predtým zospodu tiež natrieme džemom.",
+      "Takto pripravený punčák prikryjeme fóliou, zatažíme a dáme do chladničky stuhnúť (najlepšie na celú noc).",
+      "Príprava polevy: Na polevu zmiešame všetky uvedené suroviny do hustejšej kaše a potrieme ňou vrch vychladeného koláča.",
+      "Necháme poriadne schladiť, vhodne dozdobíme a krájame horúcim nožom."
+    ],
+    "ingredients": [
+      {
+        "component": "Korpus",
+        "name": "Vajcia",
+        "amount": "9 ks"
+      },
+      {
+        "component": "Korpus",
+        "name": "Hladká múka",
+        "amount": "9 polievkových lyžíc"
+      },
+      {
+        "component": "Korpus",
+        "name": "Kryštálový cukor",
+        "amount": "9 polievkových lyžíc"
+      },
+      {
+        "component": "Korpus",
+        "name": "Vanilkový cukor",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Punčovina",
+        "name": "Malinové pyré",
+        "amount": "100 ml"
+      },
+      {
+        "component": "Punčovina",
+        "name": "Voda",
+        "amount": "300 ml"
+      },
+      {
+        "component": "Punčovina",
+        "name": "Šťava z pomaranča",
+        "amount": "z 1/2 ks"
+      },
+      {
+        "component": "Punčovina",
+        "name": "Citrónová šťava",
+        "amount": "troška"
+      },
+      {
+        "component": "Punčovina",
+        "name": "Malinový sirup",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Punčovina",
+        "name": "Škorica",
+        "amount": "troška"
+      },
+      {
+        "component": "Punčovina",
+        "name": "Punčová aróma",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Punčovina",
+        "name": "Rum",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Na potretie",
+        "name": "Malinový džem",
+        "amount": "na 2 pláty"
+      },
+      {
+        "component": "Poleva",
+        "name": "Práškový cukor",
+        "amount": "200 g"
+      },
+      {
+        "component": "Poleva",
+        "name": "Malinové pyré",
+        "amount": "1-2 polievkové lyžice"
+      },
+      {
+        "component": "Poleva",
+        "name": "Voda",
+        "amount": "2-3 polievkové lyžice"
+      },
+      {
+        "component": "Poleva",
+        "name": "Punčová aróma",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Poleva",
+        "name": "Citrónová šťava",
+        "amount": "pár kvapiek"
+      },
+      {
+        "component": "Poleva",
+        "name": "Olej",
+        "amount": "1 polievková lyžica"
+      }
+    ]
+  },
+  {
+    "title": "Bounty roláda",
+    "description": "Jednoduchá nepečená roláda v štýle obľúbenej tyčinky Bounty, pripravovaná z drvených čokoládových sušienok a maslovo-kokosovej plnky.",
+    "prep_time_minutes": 30,
+    "category": "Nepečené dezerty",
+    "yield": "1 roláda",
+    "metadata": {
+      "source_type": "Vytlačený text z internetu",
+      "translation": "Originálny text v češtine bol pre konzistentnosť preložený do slovenčiny."
+    },
+    "instructions": [
+      "300 g čokoládových sušienok rozdrtíme v kuchynskom robote (alebo valčekom).",
+      "V ďalšej mise rozpustíme 3 polievkové lyžice cukru v 150 ml horúcej vody. Vodu necháme vychladnúť a následne túto sladkú vodu pridáme do misy so sušienkami.",
+      "Dobre premiešame a pridáme 1 polievkovú lyžicu kakaa. Mixujeme (alebo miesime), kým sa nevytvorí lepivá homogénna zmes (cesto).",
+      "Čokoládové cesto rozotrieme na potravinovú fóliu, aby vznikla nie príliš hrubá a rovnomerná vrstva.",
+      "Príprava plnky: Do inej misy vložíme 150 g zmäknutého masla, pridáme 60 g práškového cukru a 180 g kokosu. Všetko dobre premiešame.",
+      "Vytvoríme druhú vrstvu z kokosovej plnky a rovnomerne ju rozotrieme na čokoládovom ceste.",
+      "Roládu opatrne zrolujeme pomocou fólie, pevne ju zabalíme a chladíme v chladničke po dobu 2 hodín."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Čokoládové sušienky",
+        "amount": "300 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Kakao",
+        "amount": "1 polievková lyžica"
+      },
+      {
+        "component": "Cesto",
+        "name": "Voda (horúca)",
+        "amount": "150 ml"
+      },
+      {
+        "component": "Cesto",
+        "name": "Cukor",
+        "amount": "3 polievkové lyžice"
+      },
+      {
+        "component": "Kokosová plnka",
+        "name": "Kokos",
+        "amount": "180 g"
+      },
+      {
+        "component": "Kokosová plnka",
+        "name": "Maslo (zmäknuté)",
+        "amount": "150 g"
+      },
+      {
+        "component": "Kokosová plnka",
+        "name": "Práškový cukor",
+        "amount": "60 g"
+      }
+    ]
+  },
+  {
+    "title": "Venčeky z odpaľovaného cesta",
+    "description": "Klasické odpaľované venčeky s detailným postupom prípravy cesta a sviežim ananásovým krémom.",
+    "prep_time_minutes": 90,
+    "category": "Zákusky / Odpaľované cesto",
+    "yield": "1-2 plechy venčekov",
+    "metadata": {
+      "source_type": "Vytlačený dokument",
+      "note": "Recept obsahuje dôležité technologické upozornenia o presných teplotách a zákaze otvárania rúry počas pečenia."
+    },
+    "instructions": [
+      "Do hrnca so širším dnom dáme 380 ml studenej vody, pridáme 1/4 lyžičky soli a 188 g rastlinného tuku. Vodu s tukom spolu rozvaríme.",
+      "Keď zmes vrie, naraz do nej prisypeme 188 g hladkej múky špeciál. Na variči znížime teplotu a cesto za stáleho miešania odpaľujeme.",
+      "Spočiatku je cesto riedke, no počas varenia zhustne. Miešame dosť rýchlo, aby v ceste neboli surové hrudky múky. Teplotu mierne zvýšime a cesto odpaľujeme a stále intenzívne miešame, aby sa neprepálilo.",
+      "Odpálené cesto odložíme a necháme asi 3 minúty chladnúť.",
+      "Zatiaľ si pripravíme 5 vajíčok strednej veľkosti (M). Ak sú vajíčka väčšie, musíme pridať viac múky, ak menšie, tak viac vody.",
+      "Vajíčka do horúceho cesta vylejeme naraz (po jednom by sa v ceste uvarili). Cesto hneď šľaháme na vysokých otáčkach. Spočiatku je riedke, no po 5 minútach zhustne. Správna hustota je veľmi dôležitá – cesto by sa malo liať ako sopečná láva.",
+      "Hmotu preložíme do cukrárenského vrecka s ozdobnou špičkou s priemerom 7,5 mm.",
+      "Na plech striekame venčeky tesne pred pečením (použijeme papier na pečenie, aby sa nepraskali). Striekame dve vrstvy cesta na seba tak, že horná vrstva musí o 1 mm prekrývať spodnú vrstvu, aby sme neurobili špice.",
+      "Venčeky pečieme naraz vždy len na jednom plechu. Rúru predhrejeme na 240 °C. Po vložení pečieme 10 minút, následne teplotu znížime na 180 °C a pečieme 18-20 minút.",
+      "POZOR: Počas pečenia rúru vôbec neotvárame, lebo surové, nedopečené venčeky by spľasli.",
+      "Vychladnuté venčeky predelíme a plníme ananásovým krémom (alebo iným podľa výberu)."
+    ],
+    "ingredients": [
+      {
+        "component": "Odpaľované cesto",
+        "name": "Vajcia (veľkosť M)",
+        "amount": "5 ks"
+      },
+      {
+        "component": "Odpaľované cesto",
+        "name": "Voda (studená)",
+        "amount": "380 ml"
+      },
+      {
+        "component": "Odpaľované cesto",
+        "name": "Rastlinný tuk (Hera / Palmarin)",
+        "amount": "188 g"
+      },
+      {
+        "component": "Odpaľované cesto",
+        "name": "Hladká múka špeciál",
+        "amount": "188 g"
+      },
+      {
+        "component": "Odpaľované cesto",
+        "name": "Soľ",
+        "amount": "1/4 až 1/2 lyžičky"
+      },
+      {
+        "component": "Ananásový krém",
+        "name": "Sterilizovaný ananás so šťavou",
+        "amount": "565 g"
+      },
+      {
+        "component": "Ananásový krém",
+        "name": "Pudingový prášok Zlatý klas",
+        "amount": "55 g"
+      },
+      {
+        "component": "Ananásový krém",
+        "name": "Rastlinná smotana (Vitala krém)",
+        "amount": "500 ml"
+      },
+      {
+        "component": "Ananásový krém",
+        "name": "Cukor",
+        "amount": "podľa potreby"
+      }
+    ]
+  }
+]

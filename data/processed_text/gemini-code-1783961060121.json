@@ -1,0 +1,546 @@
+[
+  {
+    "title": "Linecké + orechy",
+    "description": "Tradičné linecké cesto obohatené o mleté orechy, vhodné na vianočné vykrajovanie.",
+    "prep_time_minutes": 40,
+    "category": "Suché pečivo",
+    "yield": "1-2 plechy",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "paper_condition": "Malý odtrhnutý papierik s mastnými fľakmi",
+      "note": "Recept obsahuje iba zoznam surovín. Postup prípravy chýba. Prvá surovina je napísaná nečitateľne (zrejme ide o slovo 'Hery' - tuk na pečenie)."
+    },
+    "instructions": [
+      "Postup v recepte nie je uvedený. Zvyčajne sa všetky suroviny spracujú rukami na hladké cesto, ktoré sa nechá odležať v chlade, následne sa rozvaľká, vykrajujú sa z neho tvary a pečie sa do ružova."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Tuk na pečenie (pravdepodobne Hera)",
+        "amount": "250 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Práškový cukor",
+        "amount": "150 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vaječné žĺtka",
+        "amount": "2 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vanilkový cukor",
+        "amount": "1/2 balíčka"
+      },
+      {
+        "component": "Cesto",
+        "name": "Mleté orechy",
+        "amount": "50 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Hladká múka",
+        "amount": "450 g"
+      }
+    ]
+  },
+  {
+    "title": "Vínové - slané",
+    "description": "Jednoduché slané pečivo, do ktorého sa pridáva biele víno pre lepšiu krehkosť.",
+    "prep_time_minutes": 35,
+    "category": "Slané pečivo",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "note": "Postup nie je uvedený."
+    },
+    "instructions": [
+      "Postup nie je uvedený. Suroviny sa spracujú na cesto, rozvaľkajú sa, potrú vajíčkom (prípadne posypú syrom/rascou) a upečú."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Hladká múka",
+        "amount": "200 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Tuk (Hera)",
+        "amount": "1 ks (250 g)"
+      },
+      {
+        "component": "Cesto",
+        "name": "Soľ",
+        "amount": "trocha"
+      },
+      {
+        "component": "Cesto",
+        "name": "Víno (biele)",
+        "amount": "6 PL (polievkových lyžíc)"
+      },
+      {
+        "component": "Cesto",
+        "name": "Prášok do pečiva",
+        "amount": "1/2 balíčka"
+      }
+    ]
+  },
+  {
+    "title": "Zemiaková polievka - Kulajda",
+    "description": "Tradičná hustá zemiakovo-hubová polievka nakyslo, zahustená smotanou a prevoňaná čerstvým kôprom.",
+    "prep_time_minutes": 45,
+    "category": "Polievky",
+    "yield": "4-5 porcií",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka"
+    },
+    "instructions": [
+      "Zemiaky ošúpeme, pokrájame na kocky a dáme variť do hrnca s vodou spolu s pokrájanými hubami, soľou a rascou.",
+      "V kyslej smotane dôkladne rozhabarkujeme hladkú múku.",
+      "Keď sú zemiaky a huby mäkké, vlejeme smotanovú zmes do polievky a dôkladne povaríme.",
+      "Rozšľaháme celé vajce a vlejeme ho do vriacej polievky, kde ho necháme zraziť.",
+      "Na záver polievku osolíme a ochutíme nadrobno nasekaným kôprom a octom (podľa chuti)."
+    ],
+    "ingredients": [
+      {
+        "component": "Základ",
+        "name": "Zemiaky",
+        "amount": "2 väčšie ks"
+      },
+      {
+        "component": "Základ",
+        "name": "Pokrájané huby",
+        "amount": "1 hrnček"
+      },
+      {
+        "component": "Zahustenie",
+        "name": "Kyslá smotana",
+        "amount": "1 kelímok"
+      },
+      {
+        "component": "Zahustenie",
+        "name": "Hladká múka",
+        "amount": "1 lyžica"
+      },
+      {
+        "component": "Do polievky",
+        "name": "Celé vajce",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Dochutenie",
+        "name": "Soľ",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Dochutenie",
+        "name": "Rasca",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Dochutenie",
+        "name": "Kôpor (nadrobno posekaný)",
+        "amount": "1 lyžica"
+      },
+      {
+        "component": "Dochutenie",
+        "name": "Ocot",
+        "amount": "podľa chuti"
+      }
+    ]
+  },
+  {
+    "title": "Ľadové rezy",
+    "description": "Suroviny na prípravu ľadových rezov so snehovo-orechovou vrstvou.",
+    "prep_time_minutes": 60,
+    "category": "Zákusky",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "note": "Recept je veľmi skrátený. Udáva iba čísla bez jednotiek (pravdepodobne ide o dekagramy 'dkg'). Postup chýba.",
+      "unit_info": "Čísla v recepte zvyčajne znamenajú dekagramy (dkg)."
+    },
+    "instructions": [
+      "Postup nie je uvedený. Cesto sa vymiesi zo žĺtkov, múky, tuku, cukru a prášku do pečiva. Z bielkov, cukru a orechov sa vyšľahá sneh, ktorý sa pred pečením nanesie na cesto."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Polohrubá múka (v texte 'pol. m.')",
+        "amount": "35 (dkg)"
+      },
+      {
+        "component": "Cesto",
+        "name": "Tuk (Hera)",
+        "amount": "25 (dkg)"
+      },
+      {
+        "component": "Cesto",
+        "name": "Cukor",
+        "amount": "12 (dkg)"
+      },
+      {
+        "component": "Cesto",
+        "name": "Prášok do pečiva",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vaječné žĺtka",
+        "amount": "5 ks"
+      },
+      {
+        "component": "Snehová vrstva",
+        "name": "Cukor",
+        "amount": "10 (dkg)"
+      },
+      {
+        "component": "Snehová vrstva",
+        "name": "Mleté orechy",
+        "amount": "20 (dkg)"
+      },
+      {
+        "component": "Snehová vrstva",
+        "name": "Vaječné bielky",
+        "amount": "5 ks (zvyšok zo žĺtkov)"
+      }
+    ]
+  },
+  {
+    "title": "Koláč z kyslého mlieka",
+    "description": "Hrnčekový (pohárový) rýchly koláč, v ktorom základ tekutiny tvorí kyslé mlieko.",
+    "prep_time_minutes": 45,
+    "category": "Koláče",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "unit_info": "Jednotka 'P' v recepte znamená Pohár."
+    },
+    "instructions": [
+      "Postup nie je explicitne uvedený, ide o jednoduchý zmiešavaný koláč.",
+      "Všetky suroviny (kyslé mlieko, polohrubú múku, práškový cukor, olej, sódu bikarbónu) zmiešame v jednej miske.",
+      "Do cesta pridáme podľa chuti nasekané orechy, hrozienka, prípadne na kocky nakrájané jablká.",
+      "Vylejeme na plech a upečieme."
+    ],
+    "ingredients": [
+      {
+        "component": "Základ",
+        "name": "Kyslé mlieko",
+        "amount": "3 poháre"
+      },
+      {
+        "component": "Základ",
+        "name": "Polohrubá múka",
+        "amount": "3 poháre"
+      },
+      {
+        "component": "Základ",
+        "name": "Práškový cukor",
+        "amount": "3 poháre (možno ubrať podľa chuti)"
+      },
+      {
+        "component": "Základ",
+        "name": "Olej",
+        "amount": "1 pohár"
+      },
+      {
+        "component": "Základ",
+        "name": "Sóda bikarbóna",
+        "amount": "1 lyžička"
+      },
+      {
+        "component": "Prísady",
+        "name": "Orechy, hrozienka, jablká",
+        "amount": "podľa chuti"
+      }
+    ]
+  },
+  {
+    "title": "Pampúšky (Šišky)",
+    "description": "Tradičné kysnuté pampúšky, do ktorých sa pre väčšiu nadýchanosť na záver vmiešava sneh z bielkov.",
+    "prep_time_minutes": 90,
+    "category": "Sladké pečivo / Vyprážané",
+    "yield": "Veľká dávka (z 1 kg múky)",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka",
+      "note": "Recept obsahuje špecifický krok zapracovania snehu po vykysnutí, čo nie je pri šiškách bežné."
+    },
+    "instructions": [
+      "Z polohrubej múky, droždia, oleja, mlieka a 4 žĺtkov vypracujeme hladké kysnuté cesto (v recepte nazvané 'tielko').",
+      "Cesto necháme na teplom mieste kysnúť približne 1/2 hodiny.",
+      "Zo 4 bielkov vyšľaháme pevný sneh.",
+      "Po nakysnutí sneh zľahka zapracujeme ('pridať sneh') do cesta.",
+      "Ďalší postup chýba – cesto sa následne pravdepodobne rozvaľká, vykrajujú sa pampúšky, nechajú sa podkysnúť a vyprážajú sa v oleji."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Polohrubá múka",
+        "amount": "1 kg"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vajcia (rozdelené na žĺtky a bielky)",
+        "amount": "4 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Droždie",
+        "amount": "1 balenie (kocka)"
+      },
+      {
+        "component": "Cesto",
+        "name": "Olej",
+        "amount": "2 dcl"
+      },
+      {
+        "component": "Cesto",
+        "name": "Mlieko",
+        "amount": "6 dcl"
+      }
+    ]
+  },
+  {
+    "title": "Ovocný koláč - Moruša",
+    "description": "Šťavnatý kakaový koláč s ovocím (napríklad morušou), na ktorý sa po upečení vyleje časť odloženej kakaovej zmesi ako poleva.",
+    "prep_time_minutes": 55,
+    "category": "Koláče",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka"
+    },
+    "instructions": [
+      "V hrnčeku (hrnci) uvaríme Heru, vodu (0,25 l), kryštálový cukor a kakao. Zmes necháme vychladnúť.",
+      "Z vychladnutej tekutej zmesi odoberieme 1 pohár bokom (použijeme neskôr ako polevu).",
+      "Do zvyšku zmesi v hrnci primiešame polohrubú múku, vajcia, vanilkový cukor a prášok do pečiva. Dobre vymiešame.",
+      "Cesto vylejeme na plech a dáme piecť do rúry na 10 minút.",
+      "Po 10 minútach plech vytiahneme, na predpečené cesto poukladáme ovocie (moruše) a dáme dopiecť.",
+      "Hotový horúci koláč polejeme zvyškom odloženej tekutej zmesi (tým 1 pohárom) a povrch posypeme kokosom alebo mletými orechami."
+    ],
+    "ingredients": [
+      {
+        "component": "Varený základ",
+        "name": "Tuk (Hera)",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Varený základ",
+        "name": "Voda",
+        "amount": "1 pohár (0,25 l)"
+      },
+      {
+        "component": "Varený základ",
+        "name": "Kryštálový cukor",
+        "amount": "2 poháre"
+      },
+      {
+        "component": "Varený základ",
+        "name": "Kakao",
+        "amount": "2 polievkové lyžice"
+      },
+      {
+        "component": "Dokončenie cesta",
+        "name": "Polohrubá múka",
+        "amount": "2 poháre"
+      },
+      {
+        "component": "Dokončenie cesta",
+        "name": "Vanilkový cukor",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Dokončenie cesta",
+        "name": "Prášok do pečiva",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Dokončenie cesta",
+        "name": "Vajcia",
+        "amount": "3 ks"
+      },
+      {
+        "component": "Na vrch",
+        "name": "Ovocie (moruše)",
+        "amount": "podľa chuti"
+      },
+      {
+        "component": "Na posypanie",
+        "name": "Kokos alebo orechy",
+        "amount": "podľa chuti"
+      }
+    ]
+  },
+  {
+    "title": "Ovocný koláč (s kompótom)",
+    "description": "Rýchly a veľmi vláčny koláč, do ktorého sa vmiešava celý zaváraný kompót aj so šťavou.",
+    "prep_time_minutes": 50,
+    "category": "Koláče",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka"
+    },
+    "instructions": [
+      "Z 3 bielkov a 250 g kryštálového cukru vyšľaháme pevný sneh.",
+      "Do snehu ešte postupne zašľaháme 3 žĺtka a 3 polievkové lyžice oleja.",
+      "Do tejto peny pridáme hrubú alebo polohrubú múku, hrsť pomletých orechov, hrsť hrozienok, 2 polievkové lyžice kakaa a kávovú lyžičku sódy bikarbóny.",
+      "Na záver do zmesi vylejeme a jemne zamiešame 1 fľašu ovocného kompótu aj so šťavou (Upozornenie v recepte: 'To nešľaháme!').",
+      "Na vymastený a múkou vysypaný plech vylejeme cesto a pečieme vo vopred vyhriatej rúre.",
+      "Po upečení môžeme poliať čokoládovou alebo citrónovou polevou."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Vajcia (rozdelené)",
+        "amount": "3 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Kryštálový cukor",
+        "amount": "250 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Olej",
+        "amount": "3 polievkové lyžice"
+      },
+      {
+        "component": "Cesto",
+        "name": "Hrubá alebo polohrubá múka",
+        "amount": "350 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Pomleté orechy",
+        "amount": "hrsť"
+      },
+      {
+        "component": "Cesto",
+        "name": "Hrozienka",
+        "amount": "hrsť"
+      },
+      {
+        "component": "Cesto",
+        "name": "Kakao",
+        "amount": "2 polievkové lyžice"
+      },
+      {
+        "component": "Cesto",
+        "name": "Sóda bikarbóna",
+        "amount": "1 kávová lyžička"
+      },
+      {
+        "component": "Tekutá a ovocná zložka",
+        "name": "Kompót (ľubovoľný)",
+        "amount": "1 fľaša (aj so šťavou)"
+      }
+    ]
+  },
+  {
+    "title": "Jablčník (Dobré cesto)",
+    "description": "Klasický krehký jablkový koláč na plech z veľmi poddajného cesta.",
+    "prep_time_minutes": 60,
+    "category": "Koláče",
+    "yield": "1 plech",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka"
+    },
+    "instructions": [
+      "Príprava cesta: Všetky suroviny (múku, práškový cukor, mlieko/smotanu, vajce, Heru, prášok do pečiva a vanilkový cukor) spracujeme na doske na hladké cesto.",
+      "Cesto rozdelíme na 2 rovnaké časti.",
+      "Obidve časti rozvaľkáme na veľkosť plechu. (Poznámka v recepte: Plech netreba mastiť).",
+      "Jeden plát cesta prenesieme na plech.",
+      "Príprava plnky: Jablká nastrúhame (prípadne môžeme pridať mak alebo orechy) a rovnomerne ich navrstvíme na cesto na plechu.",
+      "Prikryjeme druhým vyvaľkaným plátom cesta a upečieme."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Polohrubá múka",
+        "amount": "1/2 kg"
+      },
+      {
+        "component": "Cesto",
+        "name": "Práškový cukor",
+        "amount": "150 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Mlieko (alebo kyslá smotana)",
+        "amount": "1-2 lyžice"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vajce",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Tuk (Hera)",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Prášok do pečiva",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vanilkový cukor",
+        "amount": "1 ks"
+      },
+      {
+        "component": "Plnka",
+        "name": "Jablká",
+        "amount": "1 kg"
+      },
+      {
+        "component": "Plnka",
+        "name": "Mak alebo orechy",
+        "amount": "voliteľné"
+      }
+    ]
+  },
+  {
+    "title": "Vianočky",
+    "description": "Rýchly prehľad surovín na domáce sladké vianočky.",
+    "prep_time_minutes": 120,
+    "category": "Slané/Sladké pečivo / Kysnuté",
+    "yield": "2-3 vianočky",
+    "metadata": {
+      "source_type": "Ručne písaná poznámka na zadnej strane obálky",
+      "note": "Ide o veľmi hrubý zoznam. Zjavne chýba droždie a mlieko/voda, čo svedčí o tom, že si autorka poznačila len to, čo nesmie zabudnúť, resp. presné gramáže tukov a cukrov, ktoré si nepamätala spamäti."
+    },
+    "instructions": [
+      "Postup chýba, rovnako ako tekutá zložka a droždie. Suroviny (múka, žĺtky, maslo, soľ, cukor a kvások) sa vypracujú na tuhšie kysnuté cesto, z ktorého sa po vykysnutí pletú vianočky."
+    ],
+    "ingredients": [
+      {
+        "component": "Cesto",
+        "name": "Hrubá alebo polohrubá múka",
+        "amount": "1000 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Vaječné žĺtka",
+        "amount": "3 ks"
+      },
+      {
+        "component": "Cesto",
+        "name": "Maslo",
+        "amount": "100 g"
+      },
+      {
+        "component": "Cesto",
+        "name": "Soľ",
+        "amount": "štipka"
+      },
+      {
+        "component": "Cesto",
+        "name": "Cukor",
+        "amount": "hrsť (od oka)"
+      }
+    ]
+  }
+]
