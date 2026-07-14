@@ -96,7 +96,10 @@ class DatabaseManager:
             );
             """,
             """
-            CREATE VIEW IF NOT EXISTS v_recipe_details AS
+            DROP VIEW IF EXISTS v_recipe_details;
+            """,
+            """
+            CREATE VIEW v_recipe_details AS
             SELECT 
                 r.id, 
                 r.title, 
@@ -108,7 +111,8 @@ class DatabaseManager:
                 r.category, 
                 r.metadata, 
                 r.created_at,
-                GROUP_CONCAT(COALESCE(ri.amount, '') || ' ' || COALESCE(ri.component, '') || ' ' || i.name, ', ') AS ingredients_list
+                GROUP_CONCAT(COALESCE(ri.amount, '') || ' ' || COALESCE(ri.component, '') || ' ' || i.name, ', ') AS ingredients_list,
+                GROUP_CONCAT(COALESCE(i.name_norm, ''), ' ') AS ingredients_norm_list
             FROM recipes r
             LEFT JOIN recipe_ingredients ri ON r.id = ri.recipe_id
             LEFT JOIN ingredients i ON ri.ingredient_id = i.id
