@@ -11,14 +11,14 @@ from bs4 import BeautifulSoup
 from typing import Optional, List, Any
 from pathlib import Path
 from dotenv import load_dotenv
-from telegram import Update
-from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes, MessageHandler, filters
+from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, ForceReply
+from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes, MessageHandler, filters, CallbackQueryHandler
 
 # Fix Module Resolution: ensure project root is in sys.path
 sys.path.append(str(Path(__file__).parent.parent))
 
 from src.database import DatabaseManager
-from src.ai_engine import AIEngine
+from src.ai_engine import AIEngine, RecipeSchema
 
 load_dotenv()
 
@@ -79,6 +79,24 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
     
     user_text = update.message.text
     
+    # --- Edit Mode Logic ---
+    if context.user_data.get('editing_recipe_id'):
+        if user_text.lower() in ["zrusit", "zrušiť", "cancel"]:
+            del context.user_data['editing_recipe_id']
+            await update.message.reply_text("Úprava zrušená. 🛑")
+            return
+            
+        recipe_id = context.user_data['editing_recipe_id']
+        success = await db.append_note_to_recipe(recipe_id, user_text)
+        del context.user_data['editing_recipe_id']
+        
+        if success:
+            await update.message.reply_text("Poznámka bola úspešne pridaná! ✅")
+        else:
+            await update.message.reply_text("Chyba: Recept sa nenašiel v databáze. ❌")
+        return
+    # --- End Edit Mode Logic ---
+    
     try:
         with open(SCHEMA_PATH, "r", encoding="utf-8") as f:
             schema = f.read()
@@ -103,6 +121,16 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
                 if db_results:
                     raw = await ai.format_sql_results(db_results, user_text)
                     msg = raw.split("FINAL_REPLY:")[-1].strip() if "FINAL_REPLY:" in raw else raw.strip()
+                    
+                    # Zobraz tlačidlo Upraviť iba ak našlo presne 1 recept
+                    if len(db_results) == 1:
+                        recipe_id = db_results[0].get('id')
+                        if recipe_id:
+                            keyboard = [[InlineKeyboardButton("✏️ Upraviť recept", callback_data=f"edit_recipe_{recipe_id}")]]
+                            reply_markup = InlineKeyboardMarkup(keyboard)
+                            await update.message.reply_text(html.escape(msg), parse_mode="HTML", reply_markup=reply_markup)
+                            return
+                            
                     await update.message.reply_text(html.escape(msg), parse_mode="HTML")
                     return
                 else:
@@ -145,6 +173,66 @@ async def add_user(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         logger.error(f"Error adding user: {e}")
         await update.message.reply_text(f"❌ Error adding user: {e}")
 
+async def check_and_save_recipe(context: ContextTypes.DEFAULT_TYPE, status_msg, recipe_schema: RecipeSchema) -> None:
+    try:
+        similar_recipes = await db.check_similar_recipes(recipe_schema.title)
+        if similar_recipes:
+            context.user_data['pending_recipe'] = recipe_schema.model_dump_json()
+            
+            similar_text = "\n".join([f"• {r['title']}" for r in similar_recipes[:3]])
+            text = f"Našiel som podobné recepty v databáze:\n{similar_text}\n\nNaozaj chceš pridať nový recept **{recipe_schema.title}**?"
+            
+            keyboard = [
+                [
+                    InlineKeyboardButton("Áno, pridať", callback_data="add_recipe_yes"),
+                    InlineKeyboardButton("Nie, zrušiť", callback_data="add_recipe_no"),
+                ]
+            ]
+            reply_markup = InlineKeyboardMarkup(keyboard)
+            await status_msg.edit_text(text, reply_markup=reply_markup, parse_mode="Markdown")
+        else:
+            recipe_id = await db.add_recipe_from_pydantic(recipe_schema)
+            await status_msg.edit_text(f"Hotovo! Recept **{recipe_schema.title}** je uložený v databáze. ✅")
+    except ValueError as ve:
+        await status_msg.edit_text(f"Nepodarilo sa uložiť recept:\n{ve}")
+    except Exception as e:
+        logger.error(f"Error saving recipe: {e}")
+        await status_msg.edit_text("Nastala neočakávaná chyba pri ukladaní receptu. 🤖")
+
+async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
+    query = update.callback_query
+    await query.answer()
+    
+    if query.data == "add_recipe_yes":
+        recipe_json = context.user_data.get('pending_recipe')
+        if not recipe_json:
+            await query.edit_message_text(text="Recept vypršal z pamäte. Skús to znova.")
+            return
+            
+        recipe_schema = RecipeSchema.model_validate_json(recipe_json)
+        try:
+            recipe_id = await db.add_recipe_from_pydantic(recipe_schema, force=True)
+            await query.edit_message_text(text=f"Hotovo! Recept **{recipe_schema.title}** bol pridaný. ✅", parse_mode="Markdown")
+        except Exception as e:
+            await query.edit_message_text(text=f"Chyba pri ukladaní: {e}")
+            
+        if 'pending_recipe' in context.user_data:
+            del context.user_data['pending_recipe']
+            
+    elif query.data == "add_recipe_no":
+        await query.edit_message_text(text="Pridávanie receptu bolo zrušené. 🛑")
+        if 'pending_recipe' in context.user_data:
+            del context.user_data['pending_recipe']
+            
+    elif query.data.startswith("edit_recipe_"):
+        recipe_id = query.data.replace("edit_recipe_", "")
+        context.user_data['editing_recipe_id'] = int(recipe_id)
+        await query.message.reply_text(
+            "✏️ Napíš svoju poznámku alebo úpravu k tomuto receptu.\n(Zobrazí sa na konci inštrukcií).\n\nAk si to rozmyslíš, napíš `zrusit`.",
+            parse_mode="Markdown",
+            reply_markup=ForceReply(selective=True)
+        )
+
 async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     user_id = update.effective_user.id
     if not await is_authorized(user_id):
@@ -170,8 +258,7 @@ async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE) -> No
             mime_type=mime_type
         )
         
-        recipe_id = await db.add_recipe_from_pydantic(recipe_schema)
-        await status_msg.edit_text(f"Hotovo! Recept **{recipe_schema.title}** je uložený v databáze. ✅")
+        await check_and_save_recipe(context, status_msg, recipe_schema)
         
     except ValueError as ve:
         await status_msg.edit_text(f"Nepodarilo sa uložiť recept:\n{ve}")
@@ -228,8 +315,7 @@ async def handle_url(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None
             is_image=False
         )
         
-        recipe_id = await db.add_recipe_from_pydantic(recipe_schema)
-        await status_msg.edit_text(f"Hotovo! Recept **{recipe_schema.title}** je uložený v databáze. ✅")
+        await check_and_save_recipe(context, status_msg, recipe_schema)
         
     except ValueError as ve:
         await status_msg.edit_text(f"Nepodarilo sa uložiť recept:\n{ve}")
@@ -256,6 +342,7 @@ if __name__ == "__main__":
     app.add_handler(MessageHandler(filters.PHOTO, handle_photo))
     app.add_handler(MessageHandler(filters.Entity("url"), handle_url))
     app.add_handler(MessageHandler(filters.TEXT & (~filters.COMMAND), handle_message))
+    app.add_handler(CallbackQueryHandler(button_handler))
     
     print("Bot is starting... Press Ctrl+C to stop.")
     app.run_polling()

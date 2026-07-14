@@ -10,8 +10,8 @@ from pydantic import BaseModel
 
 class Ingredient(BaseModel):
     name: str
-    amount: Optional[str]
-    component: Optional[str]
+    amount: Optional[str] = None
+    component: Optional[str] = None
 
 class RecipeMetadata(BaseModel):
     source_url: Optional[str] = None
@@ -20,11 +20,11 @@ class RecipeMetadata(BaseModel):
 
 class RecipeSchema(BaseModel):
     title: str
-    description: Optional[str]
+    description: Optional[str] = None
     instructions: List[str]
-    prep_time_minutes: Optional[int]
-    yield_amount: Optional[str]
-    category: Optional[str]
+    prep_time_minutes: Optional[int] = None
+    yield_amount: Optional[str] = None
+    category: Optional[str] = None
     metadata: Optional[RecipeMetadata] = None
     ingredients: List[Ingredient]
 
@@ -73,8 +73,11 @@ class AIEngine:
             "1. Return ONLY raw JSON. No markdown blocks, no explanations.\n"
             "2. ALWAYS query the `v_recipe_details` view instead of the `recipes` table to ensure `ingredients_list` is returned.\n"
             "3. Use ONLY columns defined in the schema. For case-insensitive searches:\n"
-            "   - If searching by recipe name, ALWAYS use `title_norm LIKE '%<term>%'`\n"
-            "   - If searching by ingredients, ALWAYS use `ingredients_norm_list LIKE '%<term>%'`\n"
+            "   - ALWAYS search in BOTH columns simultaneously using OR:\n"
+            "     `WHERE (title_norm LIKE '%<term>%' OR ingredients_norm_list LIKE '%<term>%')`\n"
+            "   - CRITICAL: Remove all diacritics from the search term.\n"
+            "   - CRITICAL: Replace spaces with '%' to match potential punctuation. Example: 'vinove slane' -> '%vinove%slane%'.\n"
+            "   - Do NOT over-lemmatize adjectives. Convert inflected nouns to base form (e.g., 'roladu' -> 'rolada'), but keep phrases like 'vinove slane' exactly as they are without diacritics.\n"
             "4. Always append 'LIMIT 5' to the end of the query.\n"
             "5. Use ONLY SELECT statements. Any other command is forbidden.\n"
             "6. JSON Format: "

@@ -3,6 +3,7 @@ import logging
 import os
 import json
 import unicodedata
+import difflib
 from typing import List, Tuple, Optional, Any, Dict
 from pathlib import Path
 from src.ai_engine import RecipeSchema
@@ -78,11 +79,11 @@ class DatabaseManager:
             """,
             """
             CREATE TABLE IF NOT EXISTS recipe_ingredients (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
                 recipe_id INTEGER,
                 ingredient_id INTEGER,
                 component TEXT,
                 amount TEXT,
-                PRIMARY KEY (recipe_id, ingredient_id),
                 FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE,
                 FOREIGN KEY (ingredient_id) REFERENCES ingredients(id) ON DELETE CASCADE
             );
@@ -244,7 +245,7 @@ class DatabaseManager:
         finally:
             await conn.close()
 
-    async def add_recipe_from_pydantic(self, recipe: RecipeSchema) -> int:
+    async def add_recipe_from_pydantic(self, recipe: RecipeSchema, force: bool = False) -> int:
         """Adds a new recipe from a Pydantic schema using an atomic transaction."""
         instructions_text = "\n".join(recipe.instructions)
         metadata_dict = recipe.metadata.model_dump(exclude_none=True) if recipe.metadata else {}
@@ -256,9 +257,10 @@ class DatabaseManager:
             await conn.execute("BEGIN TRANSACTION")
 
             # 1. Kontrola duplicity (aby sme predišli padaniu na UNIQUE constraint)
-            cursor = await conn.execute("SELECT id FROM recipes WHERE title_norm = ?", (title_norm,))
-            if await cursor.fetchone():
-                raise ValueError(f"Recept '{recipe.title}' už existuje!")
+            if not force:
+                cursor = await conn.execute("SELECT id FROM recipes WHERE title_norm = ?", (title_norm,))
+                if await cursor.fetchone():
+                    raise ValueError(f"Recept '{recipe.title}' už existuje!")
 
             # 2. Validácia surovín (poistka)
             if not recipe.ingredients:
@@ -297,5 +299,55 @@ class DatabaseManager:
         except Exception as e:
             await conn.rollback()
             raise e
+        finally:
+            await conn.close()
+
+    async def check_similar_recipes(self, title: str, threshold: float = 0.6) -> List[dict]:
+        """Skontroluje, či v databáze už neexistuje rovnaký alebo veľmi podobný recept."""
+        title_norm = strip_diacritics(title).lower()
+        conn = await self._get_connection()
+        try:
+            cursor = await conn.execute("SELECT id, title, title_norm, description FROM recipes")
+            all_recipes = await cursor.fetchall()
+            
+            similar = []
+            for r in all_recipes:
+                r_id, r_title, r_title_norm, r_desc = r
+                if not r_title_norm:
+                    continue
+                r_title_norm = r_title_norm.lower()
+                
+                # 1. Presná zhoda alebo podreťazec
+                if title_norm in r_title_norm or r_title_norm in title_norm:
+                    similar.append({"id": r_id, "title": r_title, "description": r_desc})
+                    continue
+                    
+                # 2. SequenceMatcher pre preklepy a podobné názvy
+                ratio = difflib.SequenceMatcher(None, title_norm, r_title_norm).ratio()
+                if ratio >= threshold:
+                    similar.append({"id": r_id, "title": r_title, "description": r_desc})
+                    
+            return similar
+        finally:
+            await conn.close()
+
+    async def append_note_to_recipe(self, recipe_id: int, note: str) -> bool:
+        """Pridá používateľskú poznámku na koniec inštrukcií receptu."""
+        conn = await self._get_connection()
+        try:
+            cursor = await conn.execute("SELECT instructions FROM recipes WHERE id = ?", (recipe_id,))
+            row = await cursor.fetchone()
+            if not row:
+                return False
+            
+            current_instructions = row[0]
+            new_instructions = f"{current_instructions}\n\n💡 **Poznámka od používateľa:**\n- {note}"
+            
+            await conn.execute("UPDATE recipes SET instructions = ? WHERE id = ?", (new_instructions, recipe_id))
+            await conn.commit()
+            return True
+        except Exception as e:
+            logger.error(f"Error appending note to recipe {recipe_id}: {e}")
+            return False
         finally:
             await conn.close()

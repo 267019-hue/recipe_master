@@ -37,11 +37,11 @@ CREATE TABLE ingredients (
 );
 
 CREATE TABLE recipe_ingredients (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
     recipe_id INTEGER,
     ingredient_id INTEGER,
     component TEXT,
     amount TEXT,
-    PRIMARY KEY (recipe_id, ingredient_id),
     FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE,
     FOREIGN KEY (ingredient_id) REFERENCES ingredients(id) ON DELETE CASCADE
 );
